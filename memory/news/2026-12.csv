@@ -1,4 +1,5 @@
 news_id,published_at,title,summary,source,url,stock_id,sentiment,category,importance,labeled
+gnews:8b0e44b39f58f3d5,2026-12-01T00:03+08:00,2352 佳世達- 南京明基醫院的加速器型硼中子捕獲治療AB-BNCT中心動工- 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE1FSGx2YlZfYzFqR3ZncFdJeFVVdFlseERMRzNJM3UyTkF2WnR2Vy0xbGpmYzlqQV9YSUNad3k1M1ppMzlubTV0TjBMbXI0dGQtU2tnVFdGSWQ?oc=5,2352,0,其他,0.15,1
 gnews:12b5fbaefae8af3e,2026-12-01T00:07+08:00,台揚10月損益兩平 - 經濟日報,,經濟日報,https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SUVpGbmpGdUxDc3RUNlRBaURFQjVVN3hEQ3Y4RGVGZVpkQVJqbFZNUG5EbEtydGlyalAzQnlfRzJLT3Z5NXhSRGFnXzRRUmV3RzlaTUQ1S0YtUdIBX0FVX3lxTE1VcV81VmZ2c0QzdGdUYWVqRjNpSk9aRzIzMlFab3MzMkNLM0NhRzlPOTlEYmFjaVl5QUtINkJBZEhOWnktMnpxVFVXT2NXR1dLeTBSVHctUkJWRnBPa2Jr?oc=5,2314,1,財報,0.4,1
 gnews:93814f5f43479a4d,2026-12-01T00:48+08:00,2376 技嘉 - 輝達擴大國安出口管制！「AI晶片追蹤」防非法轉運- 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jekdwaUxja3ZhQTVfQklVSkdBLXNIYXVxS1hBekdsdkhlMXVMLTJfX1ZZbDl2d182ZUtmUm5WeHllM2d2RFBBZmZWY0JndnljQ19DdURLejY?oc=5,2376,-1,政策法規,0.5,1
 gnews:78d0e0e0e096a59d,2026-12-01T01:50+08:00,討論牆 | 盤中速報 - 力士(4923)股價大漲至52.9元，漲幅達7.52% - LINE TODAY,,LINE TODAY,https://news.google.com/rss/articles/CBMieEFVX3lxTE1jRE5ybFlIVlNLcTZtSGtaZ0t2Y3pqRHZ2WkNMQnRPY2RxMTUwaVpaOFJFM3R3V0NINjFJSmxOUkQ3NnFlYkpLV3M2bTFBcnJCeE1vd1VIWHQ3d0hYMHBCMWV5TGUwcUlJYUZwaXpJWlhVODl2WmFBTQ?oc=5,4923,0,其他,0.25,1
@@ -13,7 +14,9 @@ cnyes:6674179,2026-12-01T05:10+08:00,〈台股盤前要聞〉中信金現金股�
 1.中信金控(2891-TW)30日舉行2026年第三季法說會，總經理高麗雪指出，中信金前3季累計稅後純益達632.37億元、每股稅後純益(EPS)3.18元，續創歷史同期新高；前10月稅後純益來到685.5億元、EPS達3.45元。針對投資人高度關注的股利政策，她明確表示，今年度的現金股利金額「肯定可以超越前一年(2.5元)」，過往配發率大多落在60%至65%的區間，今年在已實現FVOCI獲利挹注下，有機會突破65%。 
 
 2.台股30日為九合一大選後首天交易日，在執政黨執政縣市數量翻倍下，激勵市場上揚，早盤在電子權值股台積電(2330-TW)領軍下開高走高，包括AI相關PCB、記憶體等多點題材股百花齊放，加權指數盤中最高衝上41,208.27點，終場在MSCI調整下，大漲1811.47點或4.61%，再寫台股史上第4大漲點，收41,119.55點，不僅日K連收3紅，也",鉅亨網,https://news.cnyes.com/news/id/6674179,2376,0,其他,0.1,1
+gnews:c7d808c99c1516d9,2026-12-01T05:30+08:00,輝達GB300流入中國疑雲 技嘉喊冤：我們也是受害者 - 自由時報,,自由時報,https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVQVk5R0hWWUxTeG5iQmsyU0JTMlV6bklqaGpyN0tQMDdmT1lrZV93NDloTVRtbWtMVW5XOVlUcXJwUzdiZEx1eWRCVGxhbDVFR3gxR1RZT1Q?oc=5,2376,-1,政策法規,0.45,1
 gnews:d58d844deb96bf77,2026-12-01T05:30+08:00,輝達GB300流入中國疑雲 技嘉喊冤：我們也是受害者 - 自由財經,,自由財經,https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PSVc3aXBRUk9zRXhCRjBoUEZBRzBIcFZobnJrOUFQclQ5b0ZEaW9wTVpuUEVsXzJ2ejNzby1NckZaeTdzSVI0SW5SV1gtZV9BUDBONFFR0gFbQVVfeXFMTUU3Nnhkc0VuMWlNb3hiU3dPYTZ4Z1Z5RGhFMlFqeHhYU1l3Y3lFRS1QX24tX2NHeVdRdDktN3BVUHhSbnZta1FrOEc0VHNWdExyTzEyaVRaNS05TQ?oc=5,2376,-1,政策法規,0.6,1
+gnews:98158a0e400f7d1d,2026-12-01T05:40+08:00,輝達GB300流入中國疑雲 技嘉喊冤：我們也是受害者 - 聚財網,,聚財網,https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WNnFJS1dsZjRib2pwZmZRMzFJSFlaclItSnQ4SlFzeHBCaEVTZWpTM1FFQ0tOeEFKZHd0eXVLRGR3c1RPVUw3RXRKOFo?oc=5,2376,-1,政策法規,0.45,1
 gnews:54754c05bd6bb093,2026-12-01T06:38+08:00,"2376 技嘉 - 大盤暴漲1,811點，技嘉卻一度重挫7%！AI伺服器供應鏈的... - 股市爆料同學會 - CMoney",,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VRVh2TFA5VmpHcDFWU3llUHVWR1VqTVFYWXh3aFZWNU92N1Jyd3A2Z2xvZ0lGVmRGNU5fRllfbGlzTDJaOWM2MW1BU0ZIRzBnclViZzAwRHI?oc=5,2376,-1,籌碼股權,0.5,1
 gnews:e5ee0f50de528960,2026-12-01T08:09+08:00,3491 昇達科 - 昇達科客戶SpaceX的星鏈衛星星座最新動態（截至11月29... - 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aY0hpelFYd2hXX0hPc0p4blZFWVhmcllYSFVRUXNHZnZQYVFlU2ZyYzZhOW5XUXJKQnBTdV8xdmt2WUk1Z1hzTWFvQnIxdUtsSWlwdTBLYXY?oc=5,3491,1,產業趨勢,0.4,1
 gnews:6aec9b83a0d068fa,2026-12-01T08:13+08:00,《通網股》注意股：台嘉碩 近5日漲32.89% - 富聯網,,富聯網,https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTlVpSnhKQTZtUTdVR2hqUm9mSzdiSXVpanYxZTV6aEZKcDZ1T2dPUmtubkxuUUx0UUYwcFlaVmlCQlgxTmJOSUtCWmpfbHZBbXRsMWpmTkpSSG1NMHV6UVZGblQzaFV6cmVfSWVEYTh1Y0R4eDB2WnJqU3B1b2ZYS0I5czBwc0k0?oc=5,3221,0,籌碼股權,0.2,1
@@ -69,6 +72,7 @@ PCB全製程廠敬鵬2026年第三季營收爲48.12億元，毛利率竄升到20
 
 法人看好，敬鵬2026年整體",鉅亨網,https://news.cnyes.com/news/id/6676646,6108,1,其他,0.2,1
 gnews:34266bbd1ee6c764,2026-12-01T10:04+08:00,【聯光通 FY2026 Q3 法說會】營收成長22%卻陷毛利危機 EPS 0.37元較去年腰斬 - BigGo 財經,,BigGo 財經,https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aaGZYcEJnbndRZGFjVXVJV21MSTRURFlxMEVPLWI0b1BxSUNMVi14bGIwUjlLNm9KVldkYUFmd0szMVczODBVMnJadnVyVThWd2gzVTVNOUlSeDQ0eDlzQnFPLVFmdw?oc=5,4903,-1,財報,0.6,1
+gnews:9a0f3b5158b8c8ee,2026-12-01T10:06+08:00,"盤中速報 - 華邦電(2344)股價拉至漲停，漲停價125.0元，成交60,063張 - 鉅亨網",,鉅亨網,https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnWFNiVlNIcV8zRXRvZlpLd29kdldYRFBfTmRrdTJ4ZlBOTll2NzBQTjZNak15Y0FQd0dPTW9jZ3hFTXZBRWZSWGUtSWNseVE?oc=5,2344,1,籌碼股權,0.4,1
 gnews:7a02b89ef383a5b6,2026-12-01T10:11+08:00,記憶體還在漲！「這檔」連4漲33.6%攜青雲漲停 華邦電、群聯都衝9% - Yahoo股市,,Yahoo股市,https://news.google.com/rss/articles/CBMimgJBVV95cUxPRDRzaU9kM0dmNGtJYUF1bHJUZ1liRnlQcnViQ083YmhKNjJUUHJwNm1SYl9sbmh6QnlFOG05bEc5ZHJTay14TUFTNmhsdXJhUDJIVk9UU0p1R0N4VUI3SDczM05VNXRHandwT3YtcmxPQzYzTGUxOW0zRF9xemNpMHpHd1JpZmk1S0VpdW90VVh1MEM0SjN3em01LVJpN1JnalktS0VvZEIyeXlyd09menJaUkk0U2FobDg3MXpYQ3BEenk4UmFiVGxKQkZadnUtLVNzSjlRZEVRYVBQNFlwYVdVQnVZSkJ5djVWNzljalNTWm9Gb3h6WXZ1REw3Y0oxVFpDT0RJWDRRdFNjOXh5Z1l5eGZPaHk4Qnc?oc=5,2344,1,產業趨勢,0.4,1
 cnyes:6676687,2026-12-01T10:17+08:00,〈焦點股〉精確搭低軌衛星題材 連亮二顆漲停燈,"精確切入SpaceX旗下Starlink供應鏈，取得衛星接收器V4系列高壓外殼總成訂單，合作長達8年，預計年底出貨
 旗下歐洲精確(UATE)承接星鏈民用衛星接收器基座外殼，應用於家用衛星網路終端設備
@@ -87,6 +91,7 @@ cnyes:6675501,2026-12-01T11:00+08:00,〈焦點股〉人形機器人題材點火 
 
 友在半導體測試設備與基礎建設亦有新進展，下一代由Intel轉向AMD架構的晶圓廠測試設備產品已開始送樣，預計明年第3季至第4季放量。此外，內建運算能力的8B2一體成型AI攝影機已送樣至美國機場進行停機坪安全監",鉅亨網,https://news.cnyes.com/news/id/6675501,5484,2,產業趨勢,0.6,1
 gnews:2231a6c055a09855,2026-12-01T11:00+08:00,【10:59 即時新聞】旺宏(2337)亮燈漲停，記憶體族群走強成盤中焦點 - CMoney投資網誌,,CMoney投資網誌,https://news.google.com/rss/articles/CBMijgFBVV95cUxOT3hOWEdnT2VubUJNakVQMmxGM0ZWQThMdGVNcGRwRHJYM2d6a1g4RmhHR293dnlsVGJKMnRKZjhZQ1ZEczN4MDdYYmRzVDNMZzloblRKQjc5U2hfUFRnN0RHb0JHeE1CVlBTWEk3TjA4S1l0elpVTkVaaTc3YnBzNjN3blZWNERwNF8yOWFB?oc=5,2337,2,產業趨勢,0.5,1
+gnews:4af0102c55da6889,2026-12-01T11:03+08:00,2356 英業達- 最後上車機會了給大家參考一下- 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwNXVsaXZWczlWMkpvTmR5VDZpSXR1ZWZzN2FhUEhvNlpwVS0wVVM0Zl9Uc0trRnpUSHFqZG8yMzEycTdzOXZwckEzYjNOaG9kTGQwWVVfb1Y?oc=5,2356,0,其他,0.05,1
 gnews:ca60c60ff8d5d461,2026-12-01T11:09+08:00,仁寶小金雞普達12月下旬上櫃！海外大訂單報喜 明年營收看增2成 - 緯來新聞網,,緯來新聞網,https://news.google.com/rss/articles/CBMihgFBVV95cUxPTnRmZnFGTktEUG5CbWcxU0gxdlhvN3VfU1A0YTNzOEJybms2emRxUEV6cWo0WG44dk9qbUtsdXlhRFYzRmhFeE82dE1xZmRDOGtUSjhyQVlqMnBURmdXWnNyLWgxMzlnM3dGVzNldEo4dkg2dFhic0t3eXpIVVo3a1liUFozUQ?oc=5,2324,2,訂單客戶,0.6,1
 gnews:2865acc423500b92,2026-12-01T11:12+08:00,記憶體全面暴衝！南亞科、華邦電、旺宏3檔同步亮紅燈 - 聚財網,,聚財網,https://news.google.com/rss/articles/CBMiTEFVX3lxTE84UlVydnY1Umxyb1FYdm0wYzJsd0xJcUFCNFh5akRVc1FjdHRrMnM2Sk1iWlU2YjR0aElieXo1WTU4ckprZXhUU1lBUEs?oc=5,2337,2,產業趨勢,0.5,1
 gnews:2865acc423500b92,2026-12-01T11:12+08:00,記憶體全面暴衝！南亞科、華邦電、旺宏3檔同步亮紅燈 - 聚財網,,聚財網,https://news.google.com/rss/articles/CBMiTEFVX3lxTE84UlVydnY1Umxyb1FYdm0wYzJsd0xJcUFCNFh5akRVc1FjdHRrMnM2Sk1iWlU2YjR0aElieXo1WTU4ckprZXhUU1lBUEs?oc=5,2408,1,產業趨勢,0.6,1
@@ -107,6 +112,7 @@ cnyes:6674181,2026-12-01T12:08+08:00,〈焦點股〉大東電斥資3.5億元買�
 前三季營收49.19億元、年增1.7%，稅後純益4.7億元、年減16.85%，每股純益7.17元，主因訂單遞延、原物料成本上揚。
 在手訂單維持百億元以上，並拓展台電外民營與海外市場。",鉅亨網,https://news.cnyes.com/news/id/6674181,1623,2,籌碼股權,0.5,1
 gnews:7535b428c325907f,2026-12-01T12:23+08:00,【12:23 即時新聞】南亞科(2408)亮燈漲停，AI記憶體題材成盤中焦點 - CMoney投資網誌,,CMoney投資網誌,https://news.google.com/rss/articles/CBMijgFBVV95cUxQbnN4ak0xTHBLanZsREYzNmVJNDZFelN3WGlMNk1tRWNQWmcyd0cyOVFNVHRldDdMRjBkMWhJcEJTMERnRGdUQ0hHcU14ZVczWEZrMEctTEItMFdOckRaVDNwbzh0ZUJWNmE2d0J3U1JJOXlYZ3pFNWY5THNXWXY1WWhlY3dnMVoyM1NSWF9B?oc=5,2408,2,產業趨勢,0.5,1
+gnews:65e23e0d8ca403a9,2026-12-01T12:28+08:00,4909 新復興- 資料 - 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE0za1otRWNCa1NUcHZ3cURLbmFUTEZja3UxY09hYks4MkMwdmdid1ZYMzhsTlVnSzZOcExWOVpVWmpjdzZLLWw2Q25RczlCT2JRak5rRFAwNnk?oc=5,4909,0,其他,0.05,1
 gnews:ccbe253ad9ace240,2026-12-01T12:29+08:00,6285 啟碁 - 隔日沖券商進場了？ - 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE5VbE1udGFWQXlwUmdZVl9kYmc3Tml6TlFCcEYtMHFwY0JXTVNnU3B5TU9KMTZCa3M2dEhwYnBHR3Rwam0wQi12TmdhRmlhMlgyLVd4UGRuZHg?oc=5,6285,0,籌碼股權,0.1,1
 gnews:803296fb04480f11,2026-12-01T12:50+08:00,4923 力士 - 攏係假！高雄查獲仿冒名牌精品581件 1家3口一條龍淘寶進貨販售- 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sSTdpbDdJSk9fYjQ4VUczd29ZQUE2a2VtekpJMFgwajFGT3h3aVpTc1VDUGdLNTJIQl9JckJDbHVvQ2E3d0E4Q2lLZ0E5V3RUU2p6dWtGZXM?oc=5,4923,0,其他,0,1
 gnews:35d74661f6e8c89a,2026-12-01T13:12+08:00,2356 英業達 - 田喬兒仔刪文速度真快，還在42.6 - 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mOFVHSEtrajFGcWxhV3o2OFFQNDd6dE5sdVB5TnRVNjZkQ3dpNWJsd01SUWtONGRaaVRfWDVEeDRFdDFwOFgtdmpodDVHTFdpSmVzUThqVFU?oc=5,2356,0,其他,0.1,1
@@ -281,9 +287,13 @@ cnyes:6677408,2026-12-01T20:40+08:00,受惠光濾片關鍵材料價格上揚 法
 法人表示，展望明年度產能，統新將隨著購鍍膜新機台將於首季陸續上線，到明年第3季，10台新購鍍膜機將完全上線，屆時產能將增加43%。
 
 此外，因統新800",鉅亨網,https://news.cnyes.com/news/id/6677408,6426,1,財報,0.6,1
+gnews:ec8c5fb160592893,2026-12-01T21:13+08:00,2353 宏碁 - 宏碁Q4營運展望，估EPS 0.65元 - 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NUi1RQkE0UHFqR1JNZUFMck10dXVveXBwQ3hhNmx2OExBQ1VfcUlER1FuSDhDSzBidmlhT0V0ejJWZnRVMG0zTUo1TUQ1ZG9GLUpISTh5REI?oc=5,2353,1,法說展望,0.3,1
 gnews:44c15e1721575d42,2026-12-01T22:42+08:00,2408 南亞科 - 2026/12/01 ➡️ 南亞科籌碼【謹供參考｜部分資訊未... - 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTFBPdXNwZnprLVp2ZTI4bG9KYnEwRVhRRldlMTlHcnZVVUZkZ0Q0WkktSXhuZUVWX3NneEVDaXQwMlNSU3NVOXVDU2UzWVBsWHdXTGczdks3dU8?oc=5,2408,0,籌碼股權,0.15,1
+gnews:6d8941f7313525d8,2026-12-01T23:38+08:00,宏碁 押價內外20% - 經濟日報,,經濟日報,https://news.google.com/rss/articles/CBMiX0FVX3lxTE40OGx6dnVRci0tbGlnVHFrV0FxMTB0WktSbEZ0SkxlazA5NjhDUmlaM2N2NTBmWHBGUGF3amhBODUtR2x5N2VJdm9FSUNMZ0k1Y3pyT0RsLUIwNGZ1Y0440gFfQVVfeXFMTjQ4bHp2dVFyLS1saWdUcWtXQXExMHRaS1JsRnRKTGVrMDk2OENSaVozY3Y1MGZYcEZQYXdqaEE4NS1HbHk3ZUl2b0VJQ0xnSTVjenJPRGwtQjA0ZnVjTjg?oc=5,2353,0,籌碼股權,0.1,1
+gnews:1664e4663654390c,2026-12-02T00:30+08:00,(6233)旺玖法說會 2026/11、旺玖財報、旺玖展望、旺玖財報投資亮點｜理柴知道:法說最速報! - 方格子 - vocus,,vocus,https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RQTRRaE8wUlplZDBEbDNycmMxQ3N1MGZ6Yy1xd0xuV1FOQ0JwTGp4SjlOR0N1ODJxU3hpYS04d1JPcjhua29EakhMRnBmRlBoNDFUZTV3a3h0RE9GcXfSAWNBVV95cUxOakNLVl9LSm05R2g3ZmVYcll3TW1jNVg2dlFUcDN2cXNCQm16NXRfUWhHbWFaRnEtVDZuYVpfSThKQkpEcHBPMmxNVnJBZXJjSkdwR3BlZmQyTThNQ2N6S2pZWEk?oc=5,6233,0,法說展望,0.15,1
 gnews:814d43b848c7ecee,2026-12-02T00:30+08:00,(6233)旺玖法說會 2026/11、旺玖財報、旺玖展望、旺玖財報投資亮點｜理柴知道:法說最速報! - 方格子 - vocus.cc,,vocus.cc,https://news.google.com/rss/articles/CBMiXkFVX3lxTE5RQTRRaE8wUlplZDBEbDNycmMxQ3N1MGZ6Yy1xd0xuV1FOQ0JwTGp4SjlOR0N1ODJxU3hpYS04d1JPcjhua29EakhMRnBmRlBoNDFUZTV3a3h0RE9GcXfSAWNBVV95cUxOakNLVl9LSm05R2g3ZmVYcll3TW1jNVg2dlFUcDN2cXNCQm16NXRfUWhHbWFaRnEtVDZuYVpfSThKQkpEcHBPMmxNVnJBZXJjSkdwR3BlZmQyTThNQ2N6S2pZWEk?oc=5,6233,0,法說展望,0.2,1
 gnews:a70ac05cc59b42e8,2026-12-02T01:18+08:00,6188 廣明 - 【12/01盤後】《廣明》出現「低檔長紅」，收盤 +8.14% - 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BRDJER2I4anZ5bmVEVXdkY2hGRjMyZWRJZi1FX0Jvb2NEb1BiOGlKOFd3emF0MUtRTGV4ZmhfYnZ1NG5iMU1wQ1VLdDc1Skg5d3FWN3ExWjI?oc=5,6188,1,其他,0.25,1
+gnews:a876a3333b798362,2026-12-02T02:20+08:00,全民權證／宏碁 押價內外20% - UDN,,UDN,https://news.google.com/rss/articles/CBMiUEFVX3lxTE03QzUwb2JaeVZRaTFFSWtHQVJoNXZHSDdEenB2dnlOY2hiZGdSUEdGSDVZMU1XekJ1X0tzaWN1d2FIb0dha0NxYXFCWGZOVGpw0gFWQVVfeXFMTTA0ZU1sLU4xUnVxMUgzYUNWNklqaWxFbERJQjNCM1FDc1BiRDNmb0c0S21iVjgyZnRjbGNkWmExc1RHcGxjT3MzRWZ5MTFzSko2ckVYNUE?oc=5,2353,0,籌碼股權,0.1,1
 gnews:a77f3bcd36f4dcb4,2026-12-02T03:00+08:00,昇達科太空題材點火- 日報 - 工商時報,,工商時報,https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XalgxeFRKbzBpZmdob2MyNEhsbC1CMDBmenI0dENrTnNhdldweHJKWHExYVdTQnRmUmxVWUJCRnB1MUhhU2l5N2UzWFA4S05TRS1nS0g1SERYTkFnRXdv?oc=5,3491,1,產業趨勢,0.5,1
 gnews:4fae8e9bbfe15424,2026-12-02T03:42+08:00,2356 英業達- 震驚業界！陸無預警管制機器人出口台灣四足機器人國家隊樂- 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xc29uRDYwV1pGeHFSQlJCWm9ncjV2Y2xRN2ljTWp5bDA4b3NxNWR4b2RpMWtwN29wRnp4T285WjZVWEZXQlZYLWpUMEhvaEc4a0lrMENXZkw?oc=5,2356,1,產業趨勢,0.3,1
 gnews:9873e1791a4a72cd,2026-12-02T05:00+08:00,昇達科、華通狂噴沒上車？專家喊主升段還沒來曝下一波大暴賺時機- 財經 - 中時新聞網,,中時新聞網,https://news.google.com/rss/articles/CBMibkFVX3lxTE5JRVZMTVN6RjdGVjhSb3J5X19fcDlsOHpZMWdlX1FkX056c2tGZ0hTSWlqUVR1Y3FpQ0FmaEMxTUN6Rm9YQm1BUi1XMEZ6UXQ5bDFjLVhvNEp2NTZQMld4LU04UDV5QUoyZDJ6ZE53?oc=5,3491,1,產業趨勢,0.4,1
@@ -482,6 +492,7 @@ cnyes:6677844,2026-12-02T09:34+08:00,〈台股開盤〉輝達GTC利多點火、�
 
 低軌衛星概念股今天續揚，燿華(2367-TW)亮燈漲停，台光電(2383-TW)、華通(2313-TW)漲逾半根停板，啟碁(6285-TW)漲逾3%，耀登(3138-TW)、金居(8358-TW)漲逾2%",鉅亨網,https://news.cnyes.com/news/id/6677844,8358,1,產業趨勢,0.3,1
 gnews:4e951b5dc2dc60a2,2026-12-02T09:37+08:00,昇達科3491股價6日飆33%！SpaceX合併題材助攻，還能漲？ - TOP1markets,,TOP1markets,https://news.google.com/rss/articles/CBMikgFBVV95cUxPNjlJV192QXRnN21aa21EcV9fOENubTdxV0Qwc2FXckNLZHYzMG1MWXhYY09iWDVaNTJac29Xalo1RXY0bGNwaS1SaDZ6SS00TFBNUTRMbXJGLVo2SWRqQV9mdzlCT2RKVDJPeVhoekVLd0ROY3BodXNhUGcxdlM5TFBLSHVCUmV5SVFNeDBDSVo2dw?oc=5,3491,1,產業趨勢,0.5,1
+gnews:91b49fd626a0c21b,2026-12-02T09:48+08:00,記憶體漲不停！「這檔」連5漲40.4%攜華邦電、旺宏噴2成 青雲狂飆9% - Yahoo股市,,Yahoo股市,https://news.google.com/rss/articles/CBMijgJBVV95cUxQa2xwck9qWm9XN1ZBWjNyT1NhN2FoYWR6a0hScFRVRjBxLVNzZmtNS05LT2Q3TkFmbG9kQlV0UHVsRjlJRHd4WmtXdGpHYTRDRE5peEplUE1pemR4d2tWLV9Mbmh3Vks5WUlzaTB0ZUpZRGhmbi0tVEsxWElEODBReW5KeHJ6TmFPdkVzdWdpQ0x1QVhXTU04cG1uVnUxb1VWU2RSRDVfZUItc3BvMURnQ19ESGVUYkVhWmRRNkNUX09JZnI5cWFrLUd3aXJSVk1DZ3ozbHFIcU04N0ZOblNhd0w4S2tUT3lNdkRqcVAyVnkwLTRUbExnWHNoLXRldXNGdXpWejN1MlJHUjUxWHc?oc=5,2344,1,產業趨勢,0.35,1
 gnews:c490d102cb815f51,2026-12-02T10:08+08:00,佳世達集團參加醫療科技展，展示動物醫療防護技術- 新聞 - MoneyDJ,,MoneyDJ,https://news.google.com/rss/articles/CBMikgFBVV95cUxOU0hUVzk1V3Q4OF9OLV9YNW0yLS1kb002QWJrOTExNm80UHdTZTdNbVBjbjVVbDVUbTVvMzZoWnVzMURHWUFUNmFmcmhSWHVlZXBxSGVpTllzOGlWaDVpY2VPV19kblI0NXNuZ0djb1FxSXd2Zm41Wk1ZYWhVSEktYkkzcmlPTEtTSEVDNnBwMGM3QQ?oc=5,2352,1,產業趨勢,0.2,1
 cnyes:6677890,2026-12-02T10:10+08:00,〈焦點股〉GIS-KY光通訊雷射封裝Q4量產 早盤強攻漲停連三日漲約25%,"觸控模組廠GIS-KY(6456-TW)受惠光通訊雷射封裝與AR光學布局發酵，今(2)日盤中買盤湧入，股價強勢攻上漲停價76.1元，成交量較前一日放大，委買張數約9000張，連三日漲約25%。
 
@@ -493,6 +504,7 @@ cnyes:6677892,2026-12-02T10:13+08:00,〈ETF成分股調整〉00878歲末換股�
 江宇騰：篩選結合股利、ESG與流動性，兼顧收益與永續",鉅亨網,https://news.cnyes.com/news/id/6677892,8299,1,籌碼股權,0.45,1
 gnews:99738af5584e5154,2026-12-02T10:19+08:00,新復興（4909）現金豐厚但本業承壓 市場等待低軌衛星訂單回溫 - 理財周刊,,理財周刊,https://news.google.com/rss/articles/CBMib0FVX3lxTE1kZ3g1cTVLZG5rTmVtSlcyT0liMWtESFJxWFZVWEVjTjhtY3dhdmtxZ0ppTFk3aTV0dlFUQVZQcEpXMjRRRlVvakpNdEZPMUNDN3lQa0xWbG82cUhDbEJhN1NQakRtVVd1WkhYcERGUQ?oc=5,4909,0,產業趨勢,0.3,1
 gnews:3e334c165a0ddc3f,2026-12-02T10:28+08:00,3491 昇達科 - 看的出主力大戶不想進兩分盤 - 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vd2RyNm8wUFFiand5ZW4zWUhucUg3UGs2aDdSc05TZlpNZUw5aDlCREJld1pFcHZEaEVqYzZSQlRHZEFHeUU0X05Vc3pXX0dNSnRwUWl0Uk8?oc=5,3491,-1,籌碼股權,0.3,1
+gnews:ab532d6c2098d1c9,2026-12-02T10:34+08:00,【即時新聞】宏碁子公司營收發威帶動獲利，法人估全年純益大增84%達69.5億！ - CMoney投資網誌,,CMoney投資網誌,https://news.google.com/rss/articles/CBMikAFBVV95cUxQV0prQmRaSEdTRTdSRjRtYlc3TFZUZ1I3T0I3OHNQdXVHNENETE8xSGlPUHhRbFVmNWx4X3dKSlR4VV9ZOVhpb1lWRk5mWDRvS2owUEo3MGRxQnNBTm8xeW9NempZNWN2R3EzMzBITDFKY0dWd2lQWEVqMUdqdGpSSTg2MjVZWFJGZGVMNVd3eEg?oc=5,2353,1,財報,0.45,1
 cnyes:6677933,2026-12-02T10:45+08:00,華碩和威剛都是大股東 華芸科技12/18上櫃 明起競拍 底價40元,"華芸科技上櫃案由群益金鼎證券主辦，預定12月18日掛牌。
 上櫃前承銷張數2225張，1700張12/3-12/7競拍，底價40元；12/8-12/10申購，12/14抽籤。
 前三季營收3.77億元、EPS 1.82元；受記憶體與硬碟漲價壓抑需求，持續推AI與私有雲布局。",鉅亨網,https://news.cnyes.com/news/id/6677933,2357,0,籌碼股權,0.1,1
@@ -502,6 +514,7 @@ cnyes:6677933,2026-12-02T10:45+08:00,華碩和威剛都是大股東 華芸科技
 gnews:982cfb14161634aa,2026-12-02T10:45+08:00,4923 力士 - AI 帶動企業級SSD 需求，NAND 快閃記憶體2026 年第三季營收季增23% 創新高- 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OMERVeWt4YXJmSlJqaG5pVmlBTktaUXoxUDBtYm1BcTVjc0oxSjFkRlRMNllUSEJRTkQ3ZFdCUjQxMmN0TUhYNlBTWEFZZVNldE1zRGNmUV8?oc=5,4923,1,產業趨勢,0.3,1
 gnews:a9be0f7029af3137,2026-12-02T10:46+08:00,3706 神達- 神達攜AMD開發AI機櫃，美國新廠分批啟- 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE9RVVEwb2cyNk1wdFJyV05GdWlNanltS1dkS09oUldiSEV1Snp2RHJNZVZjX1otb3VjRS1YUG9fWVdRWkhocDZDbkZyMzljMG9oSjBQc3FPbUw?oc=5,3706,2,訂單客戶,0.6,1
 gnews:af5da7c5ddb18976,2026-12-02T10:46+08:00,佳世達集團參加醫療科技展，展示動物醫療防護技術 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTFBic21Kejc4VGRBbGM5cWJFbFlsZ3lNQ0F6aENNX3hHbjJpbTlrTEdHUENIRWhPMVUzTjYxek1uLWwzN1QzY2lJbHByTGxQUWt2RFJZbHdCVVE?oc=5,2352,1,產業趨勢,0.2,1
+gnews:9d5a5e9df1b1a93a,2026-12-02T10:48+08:00,技嘉伺服器傳流入中國早盤跌約2.9%，公司澄清合法出貨並啟動追查-財經焦點情報站 - CMoney投資網誌,,CMoney投資網誌,https://news.google.com/rss/articles/CBMiggFBVV95cUxOUTBpbmkxcS04d1dUTG42NUxsU3ptQTUyckpvOXo1T2lqTDVSTUZHQjB3ZldyTW44blRJdGJwb2F6djRyaEJvRmRNR2tfelJRTDY5cE5SYS16dTZ5b05icUhENjhOYWdGVHF0OE1TMGRHRXNSdm9JWC1WYWJ4elhhMXRB?oc=5,2376,-1,政策法規,0.5,1
 gnews:ffd17088d1af72bf,2026-12-02T10:53+08:00,佳世達拓寵物專科醫材商機，2027醫療事業穩增- 新聞 - MoneyDJ,,MoneyDJ,https://news.google.com/rss/articles/CBMikgFBVV95cUxNUDcyZmczTFhjMlBHbXV3X0ZPaWFDcm4xTzcyYXpjWkdPc1h6WTUzZmZnS0Rlb2NpTnpUVHNWOFJkQmdIVVV6YlNZb29EdzA2YVBScVhrdUVWdmxPYnE0V29mbVl5VnJXUEY5NGstVVlxc3RUejFiZUJJQ2FHMkc0N3N2U19ybE14ZE5COWR6LWMtZw?oc=5,2352,1,產業趨勢,0.35,1
 gnews:c49c747560bdbc01,2026-12-02T10:54+08:00,【10:53 即時新聞】同亨(5490)盤中走強逾5% 聚焦短線反彈動能 - CMoney投資網誌,,CMoney投資網誌,https://news.google.com/rss/articles/CBMijgFBVV95cUxNVzNTSHlVRjNlOHpyb0JBR2pUWnpKV0Eta1dTWDdybnV3V25PczdFTXUyTHp3Q3NwYnZ1bno2aUQ5Ti1WSFd1T3lyOWU1NW1sTFZHeHQ0MGZhSHNVelhTcllCRkZLZzI2NWlRTkpZenh6ZC1FdlhTTEdqclpSWjlzLXpMbnBTYTZwZVpPTFZ3?oc=5,5490,1,其他,0.2,1
 gnews:0817a1a4441f2d33,2026-12-02T11:15+08:00,【即時新聞】昇達科(3491)前三季賺超去年，這「3檔概念股」賣壓同步出籠！ - CMoney投資網誌,,CMoney投資網誌,https://news.google.com/rss/articles/CBMikAFBVV95cUxNaHViRzVfcGZyM1JqS0FGaEdwZEhnc2thcmpqY0NCWE9kWTNVQngwUklZZ1RSdl9VV002NlBmMnhaaHpQbTVTY0YtRUxWQ3c4SXVOTHpJdE5ycEwtNkpjbWdSRWpmOENZUXg4eENJZVJOQlBuMjh6bWVBUEpocmNqWFgxelp0b09aZ0xjdW55QUg?oc=5,3491,0,財報,0.4,1
@@ -536,6 +549,7 @@ cnyes:6677993,2026-12-02T11:55+08:00,〈焦點股〉輝達攜Space X打造太空
 
 元晶先前針對太空太陽能指出，今明兩年量體雖然還小，但已有澳洲、歐洲及日本等地的衛星業者洽談，預期明年下半年需求將逐步提升，靜待相關需求爆發。",鉅亨網,https://news.cnyes.com/news/id/6677993,6443,2,產業趨勢,0.65,1
 gnews:628f350376d1c97b,2026-12-02T12:01+08:00,非紅供應鏈受矚，仁寶卡位四足機器人商機- 新聞 - MoneyDJ,,MoneyDJ,https://news.google.com/rss/articles/CBMikgFBVV95cUxOMTBkd2MzN2FuNlBZQWxTNGw2V0t2T3lxZ1BlSHlVa2ZjS2FGTWpSRmlva0tuWVluUnFlYnRBZHhVbktNZ1hLLUx5UC1BRVRlc1d1N3Z4ZmNBYi1mUWpuNTZKa1YwRWNGdW4wcmFLQmZ2VDdIenU4cmU5NmFtd0dscXU5WmVmTUxkWVZ2cXdqdktFUQ?oc=5,2324,1,產業趨勢,0.4,1
+gnews:bc5d5dbe2d49e978,2026-12-02T12:09+08:00,2353 宏碁 - 你的子公司宏碁遊戲已經漲停了 - 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5bEtCNXdURGdTRklLSWtZR3U0OExBT2JUZWxCaEdNQjhqMVNwRUg2VG0yXzlnUEk4Q2I3MU9RdGEwcVFKZnNXNk5sLTh0bFlWZHA5dmlLWDk?oc=5,2353,0,其他,0.1,1
 gnews:7c5d4c01cf70634d,2026-12-02T12:23+08:00,2324 仁寶- 金仁寶許勝雄：AI應用範圍擴大未來1至2年仍供不應求- 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE8ydW1YZGc4TnZDWXZzQzlFUmk3aFB5akpDM29QVlJmb1liZ2wtTGNCc21TLW4wSXNmaW03NENoT0pIZDZZTXJwWURFelkzUlZQaE5ONGx0cHg?oc=5,2324,1,產業趨勢,0.4,1
 gnews:1c1850bbecf3ff77,2026-12-02T12:29+08:00,【即時新聞】昇達科(3491)前三季賺超去年跌逾4%，這「4檔概念股」同步遭調節！ - CMoney投資網誌,,CMoney投資網誌,https://news.google.com/rss/articles/CBMikAFBVV95cUxNM3dscGJqUGNDY2k4bTdKSXRiVVVCUkRmMklKOGdyTzBTeTI3ajkwY1RyV3ZaWmpFQ212dUdWWXBLQkUydHZJUkVLemRMbkFCaFpJNVNvRzhiVElmYi1UOGtEdHVVU1h5TDFmdU96NHpDT0VjUFhxU04yMFlPdktBM2lOTWdHZFJsS2NsTDhCYmw?oc=5,3491,0,財報,0.3,1
 gnews:c2a6c9d74a2269b8,2026-12-02T12:38+08:00,2324 仁寶- 非紅供應鏈受矚，仁寶卡位四足機器人商機- 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2RmxibXBIYW9LUWZwS3BRV3lSY3oyX2JndXhzOWNwakJuVTNMdHhCMHIyMzFnRVliRzZydUFTNmV5ejB0NGViQjJkVXRTTEpVSXVOWFRYM3Y?oc=5,2324,1,產業趨勢,0.4,1
@@ -553,11 +567,14 @@ gnews:36412c5e839a4781,2026-12-02T14:54+08:00,神達攜AMD開發AI機櫃，美�
 gnews:7e577a8b3c6a110b,2026-12-02T15:07+08:00,《通網股》非紅供應鏈洗牌！正文重押高速光通訊、董座估最快5年成形 - 富聯網,,富聯網,https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTXBQdzZ1MUgyV1RhbUtyQ0loem9aWUZ1dzR5TGNVbE5XbmQ4bkdIZ0RYb0RwMGZEZDJvN0hGWTBoQlBibGxJemQ3SUNzLXdlSU9KR3Z1RFpwVGxuLTh3Rm1HOW8tNEV5WGxlbE1aVTJTUGxQRllRdXZESHpaTFNFYjhER1gxYnlu?oc=5,4906,1,產業趨勢,0.5,1
 gnews:4debd37421f1427e,2026-12-02T15:15+08:00,營收：其陽(3564)11月營收2億8533萬元，月增率-6.40%，年增率24.49% - 富聯網,,富聯網,https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLXQ0Qmh0Y3FHYkV5Y0Q4clVRZ2RsQlBYemZPdEtEREpKcHZIZU9sLVJ0UGxJb0ZqVzZJX3htdDlaSmhjT21mbEtzQncteng2QjhudEJncElaRUFJOEd0MnBkdHV2dElpM0VtWmxLWnFDTld3cmdjcC0xVk1CYURrYkpSZzliMFZ3?oc=5,3564,1,營收,0.45,1
 gnews:dbf9d19156874dbd,2026-12-02T15:17+08:00,2408 南亞科- 記憶體昨天說漲，今天說跌... - 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ubzFWQnVrRHA0enphcUp1Q1pIX1l6QkIwaEFkako1bkhwY1lyaFBRandPRXV5TU9nZnpvRWh4YkpUODFmeTI1RWR3Q0U3blpnVDVHS0VqWVM?oc=5,2408,0,其他,0.05,1
+gnews:7eaf24906b97927e,2026-12-02T15:31+08:00,其陽(3564) 個股概覽 | 個股 - 股市 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Lc0RlZzlNWGNSYU5LUmY4aTV4WTFYM041OGVyM2tnSU9jTXF0ZVdaOXB4a1AwcnRLYncyV3d1T1pRSG03elZ2YVhMRUM0ZDk2cjVB?oc=5,3564,0,其他,0.05,1
+gnews:dbaab6914f0a81a8,2026-12-02T15:31+08:00,宏碁加拿大個人電腦於第3季居冠 逆勢成長展現強勁動能 - UDN,,UDN,https://news.google.com/rss/articles/CBMie0FVX3lxTE03bEZTZnNmaEl2TG02WTVsTFdjWS1QcWRydjRHbnROYXQ5bzg3ZWRnaE5HVVlia2lKdE9DWnBCekhrcUgzSEF6aVkxaUotZ2M1SXNlcHJVUWhScmpmWUNvNXRMSTE2cjl2QVh2ZXNHRk5ZbkpXRXZlZGJOUdIBVkFVX3lxTE9MR0hiVWh6T3RWTTgzSHhQTWhPVXdTNm4weGE1X3Y2QjJYbTk3OEFxM25WQ0xmbFNWZ00wbDBPSV9mVlQ1TmY5dnhGZlhmZVhNR1ZRa0R3?oc=5,2353,1,營收,0.25,1
 cnyes:6678156,2026-12-02T15:43+08:00,精湛光學外銷出貨量增加  11月營收8436萬元年增34.5%,"精湛光學11月營收8146萬元，月減11.68%、年增34.51%，前11月營收7.71億元、年增28%。
 前三季營收6.01億元、稅後純益1.05億元，EPS 2.62元，年增1.1倍。
 印度扣件與緊固件篩選機出貨大增；吳俊男任金屬及扣件產業聯盟首任會長，湖內廠備15台設備。",鉅亨網,https://news.cnyes.com/news/id/6678156,2070,1,營收,0.55,1
 gnews:1c88952bba9ba9f2,2026-12-02T15:46+08:00,正文OOBM已取得大型DC訂單，明年再添客戶- 新聞 - MoneyDJ,,MoneyDJ,https://news.google.com/rss/articles/CBMikgFBVV95cUxOaWJIYUxQSHhoQ2lOb0VXRm9ZSmJLNDQzS05rRG95cndfQlhmR2E1VTNZQnhVakxZeC1qc2ZXVGpKRzlDZlhyd0RUZmdLMnZLWXRUcGJiR0lpWHdzZWluaHJHSWZCZWZ6NkVLUHVYTGx0eUtPMmU0TFFLTm9lZjNQdFlFaWE0bjl2Sm5BcGt6OUF1dw?oc=5,4906,1,訂單客戶,0.6,1
 gnews:e1c6ba6da842cc19,2026-12-02T15:54+08:00,3564 其陽- 其陽115年11月營收2.85億、年增24.49% - 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TeWZUUllaMGVIVmVWYV9PdWRZYV8wR25qSGtucUozOFJEYXZ6cGdJaUxPeVgwOHpDb0Y2TXRBV3JWWTRDNlZBczRZdnZhekFROUl0YWNuZUk?oc=5,3564,1,營收,0.5,1
+gnews:378c91fa03594eef,2026-12-02T15:55+08:00,記憶體狂歡行情退燒？DRAM雙雄齊收黑「華邦電跌逾6%」 模組廠綠一片、青雲挫8% - Yahoo股市,,Yahoo股市,https://news.google.com/rss/articles/CBMihwNBVV95cUxNM1N3ellZT0JBbWxweTRfYXlCX3I2ZUd0TEY4TVd1bXh1UEMyc2dsb0htT0RJQU94UnM3S1h6dUhncG5aTUxHVF9wNDNmTXZ5WW42SVp4bnBCZ051UUJDbkVUdVY3VHFGVHlGeWdDTkZFOWFOSkl3aVRYLUJPaFdoSXdNR2EySzNxQ2R2ZmdaUkwyR0h6Zm5hOVJPamxnenQ4UjJuQnhObVY4N2FrUXV4UzlCWTRCSjltWjB5djJ2ZWU5ZzE1U0FqNHJETXFpeFIyV094SkhyMFpXbGFhTk52NUNldG13SXZRSWI1MFFqZFExVTVpZUdMdWN1V1ZVY240MkpqaHF6VWRMNHZObndTMGZfN1dza180QnZndGNDYVlhSzB0ZXFFN1FIZVJTSmhLenFCWkx4OWU4YjE4ZTU5N09nZmRxT0w4NDVjRVBHbEZ5cm1Cc09XM2xTUi1oR19kVV9GajZZQlh5UERSQlZNZW5GWUg1VEYwTnpWY1lIU3dRV0tiZzFV?oc=5,2344,-1,產業趨勢,0.5,1
 gnews:edea5346d4108d63,2026-12-02T16:05+08:00,仁寶規劃推出NVIDIA Vera RTX PRO伺服器 全面加速企業AI代理 - UDN,,UDN,https://news.google.com/rss/articles/CBMiUEFVX3lxTE9CZWl0bXA5YTA5b253cU9PeEpqem5BMldLamZLbFNJdk1xdHhfMXRNYWY0S2wzQkVCZ0FuRElCd0oxMDVad093SlhOemJXNXBZ0gFWQVVfeXFMTjNNWFZveE1jMmdQSmFtZFF5bTc2Y3pNMTZyMFpkRThfd2pRb0NGVkdzRk1MdlByVVVfcUhEelN3NDVhQ3RwZnFKU3hUTHpTa0h6ZTJGOGc?oc=5,2324,1,產業趨勢,0.35,1
 gnews:51cdc71b83850613,2026-12-02T16:11+08:00,個股：昇達科(3491)12/3受邀參加國泰證券舉辦之「2026年Q4產業論壇」 - 富聯網,,富聯網,https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZ0xWRXpoY1QzNHBHd1IxbE1xX0ZpenFLSzI5bkVrZEREdkZ4WHBmcXVtd1RXRnNReEZYakxPM1BSbFdJS2xKdFV3V3hKbXc4Tk9wcTNtck4tSXNSblctRjd4aWl3c3hkeFlDSldfNGEtU3BJSDNXRGc4THk4MkNBYmNSR3BOZmFY?oc=5,3491,0,其他,0.1,1
 gnews:ddf665f8efc72ff4,2026-12-02T16:20+08:00,仁寶規劃推出 NVIDIA Vera RTX PRO 伺服器 全面加速企業 AI 代理 - 聚財網,,聚財網,https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlWXRyalBxaTZURlFUaG5QU2RudVM4U0tpeXRRVWpEajNxc2YxOWNlbm9yd2lxNV9TR2xqR3J4R0R5TTNnRDdBT0EzYlY?oc=5,2324,1,產業趨勢,0.4,1
@@ -578,6 +595,478 @@ cnyes:6678233,2026-12-02T16:36+08:00,急彈逾10%後爆量收斂！反彈進入�
 盤面資金轉向非電傳產與低基期補漲股，長廣、尖點、新應材、金像電受關注。",鉅亨網,https://news.cnyes.com/news/id/6678233,8021,0,其他,0.15,1
 gnews:f00e3204e51b8549,2026-12-02T16:42+08:00,個股：正文(4906)AI資料中心雙引擎啟動，明年營運展望正向 - 富聯網,,富聯網,https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZExLeVRERXpia19SSVlfZXJZUGppeWVFbWdKb29oZEpYNm9lZ1BMT1FpXzNXWnJKVlhIdUVVdkZ0NDlqcUdnUUE0Q1ZzVGFxVndOcFJhT0Jma2R2UFIzRFVhMkl5cWNoaFppdmhieEgwOFlrRDBDNlFHNnc4dVgxUDlnQWtQSnZn?oc=5,4906,1,法說展望,0.55,1
 gnews:6ac0f0bb67db326b,2026-12-02T16:50+08:00,仁寶擬推出新一代企業伺服器，加速AI代理應用升級| MoneyDJ理財網 - LINE TODAY,,LINE TODAY,https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FbVdIQjdkNXhwM3JCMnBlbGpIeHRLeThMYUItMFdQQmtVMWhCQUlkTE1XOWltZVdOUHZUYWkya0Z0Z2J6bm5ubU5TbDRRUWx0RkJEcUJn?oc=5,2324,1,產業趨勢,0.4,1
+gnews:bc957ab34cf96067,2026-12-02T16:56+08:00,4923 力士 - 〈港股盤後〉恒指收跌0.6% 科指挫1.3% 晶片與PCB概念逆勢撐盤- 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTFBjSkExT3VIVEY1d2MwdGpPWWhRUHdSNWI0aHZOdndlZkZWTWZtM0VIMzZyZjR2SDhla0diY3R4dEFaRmh5NE8zWk5WX0huYmxDWlFjRFRFVEw?oc=5,4923,0,其他,0.05,1
+gnews:57882dab698484c9,2026-12-02T17:02+08:00,個股：宏碁(2353)Q3加拿大PC市佔奪冠，10月延續領先優勢持續穩居龍頭 - 富聯網,,富聯網,https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbGRXbGd0MGJkWkVJTXhMeWd4MC00eXJ2WDkwR2RPYm9wM09qTXBCQ1lfNkpCUDFqel9CMUc1SHFQOFpwdGt3ZFF6MXVLX1NnMWpfc3I4aVkxdVNySmsybzhOM0xiMVp5eDFQQTlKSXZKRzVob0Y4ZE1TMU1OZE43RjNmdVhITUhG?oc=5,2353,1,營收,0.3,1
 gnews:47e8b60ea312c4a2,2026-12-02T17:04+08:00,正文：光模組明年下半年量產 目標3年內年產能破千萬支 - 自由財經,,自由財經,https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hck9hTU5MLWZza3MwbGVOME10ZE5FYXM5Z3NVbHNRQTZ2cVZkWVVEa2NiMEZMenVFaXhKeFUxZEhlSU44ZnNQNnVPMTJtRS1ReTE1dDlxaGpnaXBUQ0V30gFkQVVfeXFMTVpjaDh2aDhYRUt0NzRuV1QxN2E3V1VjRUYwWnlCWEo2Y0JuS2Y3MHhScGxrM1o0R25sQ09kNTlDYkRhNnRRWnpvZ3VZLVZweEFFdmxkc0xqSUxZTElscmxZLUJqUg?oc=5,4906,1,產能擴產,0.45,1
 gnews:8862ef749d5310a5,2026-12-02T17:08+08:00,正文看好光模組非紅供應鏈商機，冀打入AIDC供應鏈 - Yahoo股市,,Yahoo股市,https://news.google.com/rss/articles/CBMi0gJBVV95cUxQY09sTnNPd054R0xYRWZCRTFGemF6SS1SOTlidm1Ea0YtU1pGZlNjdUJsWHJUQ2t0MzJGSHBPUHRrTGNUWl9DcnFlUTFBeWlhSE5Yc1pEWmtJX0FPdVRfSFQyN1pRQ1paS0pVUEI2UFpPRUY0VXUzQ1ZCeHpqenBzWUtSNWJKdVZUM3FneEVGQ2wzODI0ZVRjdHVjMmtRQ2dpSDBKSElzSFlsZzk1bTFfdmZBeVhxeUVZcTBBWUVmWFRtdUZfM2xJMWFQM0VEX1IxTlNaRmYyWFpuUi1hbTZiZk5rOTdXVlBSODlmaGxIMzVRX1JZOVZocG5oWFJJbU1od1dGMUZYc2lWMm0yVkRPUDJpMDBwREFkelVOd2E3anVwNmpITmM1WGh4YVpKamRob0JROVg2VmdqQU5MVVVnTWFORDRmblBRdDk1QnN6YS1LUQ?oc=5,4906,1,產業趨勢,0.5,1
 gnews:c34a352897b69a9c,2026-12-02T17:13+08:00,正文：光模組明年下半年量產 目標3年內年產能破千萬支 - 聚財網,,聚財網,https://news.google.com/rss/articles/CBMiTEFVX3lxTE9YSXVubVVlbWxUSHhqaW1YYVJpVUNyMkVmZzR6TnJiMzYzVi1FYUpSZWJBRld4d1Y2M2ppOF9ETHlLTGx1U2R2MzhYaTQ?oc=5,4906,1,產能擴產,0.6,1
+gnews:ecf5104ea4b03d77,2026-12-02T17:26+08:00,🥰週四旺宏，群創，友達，力積電，華邦電，南亞科，走勢 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ETkZGZFg2OVBLbEJQNzlXQV9QSFZhX2RmZlpPOVBPRkhNTnpTbF8xOVJWZ1FQbENnZ2laZ2pnaEotczZMZVRVNHhlNDZRLVZKWUJfSEYxd3Y?oc=5,2344,0,其他,0.05,1
+cnyes:6678279,2026-12-02T17:34+08:00,將捷地熱事業再推進 四磺子坪二期電廠獲准籌設,"將捷旗下結元能源四磺子坪二期地熱電廠裝置容量19.8MW，11月12日取得能源署目前立案最大地熱電業籌設許可。
+將捷規劃2026年底加入國際科技大廠綠電供應鏈，2040年總開發裝置容量目標100MW。",鉅亨網,https://news.cnyes.com/news/id/6678279,3045,0,其他,0.1,1
+gnews:71cd231c5f4aed13,2026-12-02T17:34+08:00,仁寶擬推出新一代企業伺服器，加速AI代理應用升級 - 台視全球資訊網,,台視全球資訊網,https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQlZzLXY1YzJwbTBla1dycEZKUmhBcktuS0lHWUQxLURUR0NxQl9OdWtNeHluZWtuOUZ0NVFkdEN0MWg1eHhDaVFzdVZpZmkxUUZDYTNxcmwxdVV1c1pSUHRCSWNNZ3hhTVF6enRGdHhDWnhYYkxYemlDbGdWdU5WM01ORHVDOExkc09sTVNtNE5IdXFSbmpPMEhnZFAtUnpseGROU3dxWUZna0U?oc=5,2324,1,產業趨勢,0.35,1
+cnyes:6678288,2026-12-02T17:46+08:00,反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科,"台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點
+外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱
+AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",鉅亨網,https://news.cnyes.com/news/id/6678288,2313,0,其他,0.15,1
+cnyes:6678288,2026-12-02T17:46+08:00,反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科,"台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點
+外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱
+AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",鉅亨網,https://news.cnyes.com/news/id/6678288,2317,1,產業趨勢,0.2,1
+cnyes:6678288,2026-12-02T17:46+08:00,反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科,"台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點
+外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱
+AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",鉅亨網,https://news.cnyes.com/news/id/6678288,2330,1,產業趨勢,0.3,1
+cnyes:6678288,2026-12-02T17:46+08:00,反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科,"台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點
+外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱
+AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",鉅亨網,https://news.cnyes.com/news/id/6678288,2367,0,其他,0.1,1
+cnyes:6678288,2026-12-02T17:46+08:00,反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科,"台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點
+外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱
+AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",鉅亨網,https://news.cnyes.com/news/id/6678288,2368,0,產業趨勢,0.15,1
+cnyes:6678288,2026-12-02T17:46+08:00,反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科,"台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點
+外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱
+AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",鉅亨網,https://news.cnyes.com/news/id/6678288,2383,0,產業趨勢,0.15,1
+cnyes:6678288,2026-12-02T17:46+08:00,反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科,"台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點
+外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱
+AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",鉅亨網,https://news.cnyes.com/news/id/6678288,3037,0,產業趨勢,0.15,1
+cnyes:6678288,2026-12-02T17:46+08:00,反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科,"台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點
+外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱
+AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",鉅亨網,https://news.cnyes.com/news/id/6678288,3081,0,產業趨勢,0.15,1
+cnyes:6678288,2026-12-02T17:46+08:00,反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科,"台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點
+外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱
+AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",鉅亨網,https://news.cnyes.com/news/id/6678288,3105,0,其他,0.1,1
+cnyes:6678288,2026-12-02T17:46+08:00,反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科,"台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點
+外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱
+AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",鉅亨網,https://news.cnyes.com/news/id/6678288,3189,0,產業趨勢,0.15,1
+cnyes:6678288,2026-12-02T17:46+08:00,反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科,"台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點
+外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱
+AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",鉅亨網,https://news.cnyes.com/news/id/6678288,3491,1,其他,0.2,1
+cnyes:6678288,2026-12-02T17:46+08:00,反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科,"台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點
+外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱
+AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",鉅亨網,https://news.cnyes.com/news/id/6678288,3605,0,產業趨勢,0.15,1
+cnyes:6678288,2026-12-02T17:46+08:00,反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科,"台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點
+外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱
+AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",鉅亨網,https://news.cnyes.com/news/id/6678288,4533,0,其他,0.1,1
+cnyes:6678288,2026-12-02T17:46+08:00,反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科,"台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點
+外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱
+AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",鉅亨網,https://news.cnyes.com/news/id/6678288,4576,0,籌碼股權,0.2,1
+cnyes:6678288,2026-12-02T17:46+08:00,反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科,"台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點
+外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱
+AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",鉅亨網,https://news.cnyes.com/news/id/6678288,4958,0,產業趨勢,0.15,1
+cnyes:6678288,2026-12-02T17:46+08:00,反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科,"台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點
+外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱
+AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",鉅亨網,https://news.cnyes.com/news/id/6678288,5457,0,產業趨勢,0.15,1
+cnyes:6678288,2026-12-02T17:46+08:00,反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科,"台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點
+外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱
+AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",鉅亨網,https://news.cnyes.com/news/id/6678288,6213,0,產業趨勢,0.15,1
+cnyes:6678288,2026-12-02T17:46+08:00,反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科,"台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點
+外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱
+AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",鉅亨網,https://news.cnyes.com/news/id/6678288,6274,0,產業趨勢,0.15,1
+cnyes:6678288,2026-12-02T17:46+08:00,反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科,"台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點
+外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱
+AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",鉅亨網,https://news.cnyes.com/news/id/6678288,6282,0,其他,0.1,1
+cnyes:6678288,2026-12-02T17:46+08:00,反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科,"台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點
+外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱
+AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",鉅亨網,https://news.cnyes.com/news/id/6678288,8046,0,產業趨勢,0.15,1
+cnyes:6678288,2026-12-02T17:46+08:00,反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科,"台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點
+外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱
+AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",鉅亨網,https://news.cnyes.com/news/id/6678288,8358,0,產業趨勢,0.15,1
+cnyes:6678288,2026-12-02T17:46+08:00,反彈行情結束了嗎？鎖定被錯殺的大成長飆股、台積電、國巨、光聖、昇達科,"台股早盤一度大漲1,105點至42,655點，終場收41,252點跌288點，盤中震盪1,760點
+外資台指期淨空單增601口至110,584口創新高，指數仍守10日線與月線，籌碼未明顯轉弱
+AI需求仍強，NVIDIA稱2027、2028年資本支出未見見頂；看好太空AI、ASIC、CPO、資安等族群",鉅亨網,https://news.cnyes.com/news/id/6678288,8996,0,其他,0.1,1
+gnews:95381049a73d7dec,2026-12-02T17:51+08:00,宏碁Q3加拿大個人電腦市占居冠，成長優於產業 - 台視全球資訊網,,台視全球資訊網,https://news.google.com/rss/articles/CBMinAFBVV95cUxNeUpkSXluWmpFa3BPQ2pYekF6QTVvWWc4SnhqbmVFcEFtWTVIQmx3QlREampKaENIZlhGQm1xalc4NmhTZ3htelo0QnE3MVl5NE4yRDUwZk1xWlBmcW9maldPWlNLYm0tMzRUZ3lkX1pRU3VSMFc1YzlkSTBFcGwwUnNoNFppc0xzSktpSXplWGU2ckJuN1NfUXcwSjE?oc=5,2353,1,產業趨勢,0.35,1
+cnyes:6678314,2026-12-02T18:00+08:00,〈正文法說〉Q3單季轉盈宣告營運落底 OOBM、Edge AI與印度毫米波成明年三大引擎,"正文上半年營運落底，毛利率回升至13%以上並轉虧為盈
+明年成長三引擎鎖定高速光通訊、AI資料中心OOBM與Edge AI閘道器，OOBM今年已打入美系雲端客戶、營收占約10%
+印度11月將Wi-Fi over毫米波列國標，正文去年已出貨3000套做PoC，明年可望量產並推升毫米波與衛星地面終端業務",鉅亨網,https://news.cnyes.com/news/id/6678314,4906,1,財報,0.6,1
+cnyes:6678315,2026-12-02T18:00+08:00,〈正文法說〉搶食美系非紅光通訊轉單 正文明年資本支出衝30億元創高、總產能拚破千萬支,"正文明年資本支出20至30億元創新高，衝刺高速光模組產能，目標2028至2029年年產能突破1000萬支
+全球逾90%光模組產能集中中國，非紅轉單趨勢不可逆；明年800G至3.2T需求估1.5億支
+正文稱CPO最快2028至2029年才見成長",鉅亨網,https://news.cnyes.com/news/id/6678315,4906,2,產能擴產,0.7,1
+cnyes:6678343,2026-12-02T18:18+08:00,交通部招商大會釋出逾2900億元商機 桃機三航廈免稅店2027年Q1公告招標,"交通部今(2)日於新北市舉行「115 年度交通部招商大會」，以「投資交通新未來，啟動臺灣新動能」為主軸，吸引來自金融、零售服務、建設開發及工程營造等領域企業代表共襄盛舉。交通部次長伍勝園表示，金(2026)年度招商大會共推出59件商案，金額1,754億元，釋出總商機額逾新台幣 2,895 億元，外界關注的桃園機場第三航免稅店招商規畫還在討論，預計明(2027)年1月公布相關招標事項，今天現場也也展現了豐沛的「投資台灣」能量，展現國內外企業對台灣交通建設前景充滿信心。
+
+伍勝園表示，本年度招商大會共推出 59 件商案，其中31件民參件，金額1,140億元；28件採購案件，金額1,754億元，釋出總商機額逾新台幣 2,895 億元，現場展現了豐沛的「投資台灣」能量，顯示國內外企業對台灣交通建設前景充滿信心。
+
+交通部指出，近年全力落實行政院核定「兆元投資國家發展方案」整體招商目標金額(約2,6",鉅亨網,https://news.cnyes.com/news/id/6678343,1605,0,其他,0.05,1
+cnyes:6678350,2026-12-02T18:39+08:00,宏正看好AI、資安相關需求 三大產品線明年展望正向,"宏正看好明年能源管理、電源分配受惠AI資料中心用電需求，KVM產品也因資安與邊緣AI有望成長
+AI機櫃業務仍在初期，主力供應OCP ORv3、NVIDIA MGX 1.2，楊梅新廠明年下半年建置完成後助拓展",鉅亨網,https://news.cnyes.com/news/id/6678350,6277,1,法說展望,0.5,1
+gnews:8341529f2da4a910,2026-12-02T18:54+08:00,旺玖2026營收較去年成長 未來搶攻AI商機！ - 民視新聞網,,民視新聞網,https://news.google.com/rss/articles/CBMiYEFVX3lxTE45Ylh1ZXQzSWJfbHVvSnBjWEd4WnlSNWlVczlXRkFlT28tTy1CNDNYRVVISXNMNTd6a2VfVXJ4STRmaFNmWTVvVFFRbFpiVm5McUpZR0NPWGREd1ZqRXYtYQ?oc=5,6233,1,法說展望,0.4,1
+gnews:3ec4fa11378c4022,2026-12-02T18:57+08:00,4923 力士 - 日職143人列自由契約阪神簽小島和哉、大聯盟封館- 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE9NN1BSdENWQzk3RGRlVHctOGNxWTdINWlQb000NnJPUmhXRkE4UDEyellkRW1YYlhyTm9rcTFuTGU1Wjh0V0NiSmRwc0hXVFVweGhNUThGY1A?oc=5,4923,0,其他,0.02,1
+cnyes:6678401,2026-12-02T19:14+08:00,汎瑋：明起執行購買庫藏股500張 預計斥資上限達8.68億元,"汎瑋董事會通過買回庫藏股500張，自明(3)日起至2027年2月1日，目的為轉讓員工、留才。
+買回區間價40至93元，總金額上限8.68億元，占已發行股數1.64%，董事會稱不影響資本維持。
+公司越南廠量產後因訂單遞延而虧損，盼明年Q1智慧家電新單挹注，AI伺服器與機器人材料出貨占比也看升。",鉅亨網,https://news.cnyes.com/news/id/6678401,6967,1,籌碼股權,0.4,1
+gnews:c1eaa6f025685a9a,2026-12-02T19:40+08:00,2352 佳世達- 2026 台灣醫療科技展AI醫療與健康照護- 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTFBadzBwRVlGeUt5MTJVWllqejgxS0JiZ2NlcWRrdlJ4bThXUmd3UmI2UnBvcU9QVWdyZWZzd1RPWm9zTkRlOUdBNkxKQkd5LW5kbnAtekMzVjk?oc=5,2352,0,其他,0.15,1
+gnews:5585bc09c449e58e,2026-12-02T19:43+08:00,2337 旺宏- 開始吐- 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZV1V5WXpzZE56QmF6cmh6X0tOVVJRcW9KQ3JfMjRmT2NwWVFyaldLOW1sYWdOc1RHNXQ2R3N5YVJMU2pBWG9XQk95dVNTVTFuTGxyVkpXNUo?oc=5,2337,0,其他,0.05,1
+gnews:f9dab568e90a49b0,2026-12-02T19:43+08:00,4923 力士 - AI類股受美議員批黃仁勳證詞拖累亞股走勢不一- 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE05NmtNWTRFNWQ4aXh5TjhxY2VxNTFvcFFKT185bUwyRTY1WGlkbDk3NVVmZlNMNDdUTnBvQnI1b3FDZzdHLXk0X2FwMkhObWlrR1lyVDNWNDU?oc=5,4923,-1,產業趨勢,0.2,1
+gnews:a4bdffa0f4273fcc,2026-12-02T19:57+08:00,2353 宏碁 - 台灣IT大佬驚傳過世！死訊證實了- 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE04ZTM2SzR2YlFDZU9vTnE0Z1NvZDUwMGdnQWE1eW50RV9jbkxMdmVMdTlocEpGcmNVOW9UM0hPNHJhREp4X091Y3NiVldqNWZuZGlQUGVZaUw?oc=5,2353,0,其他,0.1,1
+cnyes:6678503,2026-12-02T20:25+08:00,宏捷科11月營收年月雙減 前11月營收仍年增24.73%,"宏捷科11月營收4億元，月減5.5%、年減4.53%；前11月營收46.07億元、年增24.73%。
+法人估宏捷科第4季訂單已接滿，受中國市占率提升與韓系手機PA轉單帶動，營收有望優於第3季。
+無人機Wifi PA、VCSEL與砷化鎵太陽能等非PA產品第4季陸續貢獻。",鉅亨網,https://news.cnyes.com/news/id/6678503,8086,0,營收,0.3,1
+gnews:4efbd56da2c756ed,2026-12-02T22:30+08:00,華邦電、力積電、旺宏全被倒貨！三大法人變臉大逃殺 「這檔」遭砍2.3萬張上榜第一 - Yahoo股市,,Yahoo股市,https://news.google.com/rss/articles/CBMi9AJBVV95cUxObFFWdTVvYURnWG5qTXpyMmJTMFZxWUxabUpxYUkyWFFuX2djQ3dCTWpjTmdzZWdIdTZDaXB4bkpqVkJfMTNZUDFZV2VyTVJCb0RXOUlKU2llRjQyWjJWVU81YW80N2VlWWJpVG5xalVmallZbUhrZE94UkFwQklaMEVYWHlIWDRraGdUTGg4cXROX0d2bkcwdDRfNm5QMmkxQTBnbWZydWdTYV94eGw5aU1TZ2xmdzRmZzZxMkc3LW1ET1N4N1RvZzA3SlFtS3JsR2ZQX21ZZ2NWc0ZjVEVnMmx0ODluQ2xta3pQQzdEWnBrTEFrTjh0TWN6VkdDaHYtWnlZb0NRdnRGTWtLbVJ1VU5vbmNabEdxWXQwM3J2LVppbzVIejVvVXlHeVk3bEVtYzRRV0ZFanFUTjNlVkxCVERzRFBmOVAxNjNtcUE1SFpxUkwwaUpQVmZBZnVLQS1kS1hKc1ZBMnIxQV9keGNjN3NIR2E?oc=5,2344,-1,籌碼股權,0.4,1
+gnews:bf103ae7e4ebbf4f,2026-12-02T22:30+08:00,華邦電、力積電、旺宏全被倒貨！三大法人變臉大逃殺 「這檔」遭砍2.3萬張上榜第一 - FTNN新聞,,FTNN新聞,https://news.google.com/rss/articles/CBMiS0FVX3lxTE8zSW50YTZ5c1VLVFlIOV9rQmRycTlmN3BGNTRGV2hpd3llcHNVMURINVpiT0ppc0dSX2FENGs5ZlAwUG9acE1Ka1hPaw?oc=5,2337,-1,籌碼股權,0.4,1
+gnews:2f5b9cbdc66f760c,2026-12-03T03:00+08:00,南亞科產能滿載資本支出扶搖直上再砸6.47億元租地建廠- 日報 - 工商時報,,工商時報,https://news.google.com/rss/articles/CBMiX0FVX3lxTE11ZUZHM0YyUEtSMVlxd2VyeldhdjB2dzNxWlIxYzdpTU5xLXdjbVIxbWR4WnVVdllnYlVGR0d1dlhxdE1OSWpCQ1VuSDIyVHZNQUxZc0JGTTFON2dyeFdJ?oc=5,2408,1,產能擴產,0.5,1
+gnews:6adccc6ed12de9ea,2026-12-03T03:00+08:00,宏碁小虎隊成金雞母- 日報 - 工商時報,,工商時報,https://news.google.com/rss/articles/CBMiX0FVX3lxTE90SUlzNVJtaVpfZ2hLb3h1RDY1MUgwbHZxQ3hGNlp0TWxleVlGU2NQbzQ0MHkzTnpoeHlsUGlTTkRteUlzZ2ZYSk5uZ2tuMzhmVHB3LXBHVTcxYXQwTFg0?oc=5,2353,1,其他,0.3,1
+gnews:856494c6e0bfb576,2026-12-03T04:10+08:00,權證市場焦點－宏碁 小虎隊成金雞母 - 中時新聞網,,中時新聞網,https://news.google.com/rss/articles/CBMia0FVX3lxTFB3UVVmS2ZTb1FaWE4tYWdveEJUYWlRR1JWaFVDa0dBY0JfNG1XbHh1enlZTGEzR0hzTVZVN0RsbUxPcDdBbmV6cUFmdElMclJacmlyWDBCbGJ5clR6Q3ZRam5LRGh6SXVyY1lN?oc=5,2353,1,其他,0.3,1
+cnyes:6677477,2026-12-03T05:10+08:00,〈台股盤前要聞〉富邦金前三季獲利1272億元股利政策不變、00878換股三進二出,"台股盤前要聞 
+
+1.富邦金控(2881-TW)2日舉行2026年第三季法說會，由總經理韓蔚廷主持。金控前9月交出亮眼成績單，稅後純益達1,272.4億元，加計FVOCI權益工具處分利益後，整體對保留盈餘影響數合計達2,499.8億元、每股17.56元，總資產更一舉突破14兆元大關。面對市場高度關注的股利政策，韓蔚廷強調維持一貫目標，將以稅後純益加上OCI股票實現利益的40%至50%作為配發基準。 
+
+2.擁有182萬股民的國泰永續高股息(00878-TW)所追蹤的「MSCI臺灣ESG永續高股息精選30指數」，近期完成半年一次例行成分股審核。本次新增第一金(2892-TW)、永豐金(2890-TW)及群聯(8299-TW)等3檔個股，並刪除中租-KY(5871-TW)及長榮(2603-TW)等2檔成分股，調整結果已於12月1日生效。此次換股再次展現00878兼顧股息率與ESG永續投資理念的",鉅亨網,https://news.cnyes.com/news/id/6677477,4906,0,其他,0.05,1
+cnyes:6677477,2026-12-03T05:10+08:00,〈台股盤前要聞〉富邦金前三季獲利1272億元股利政策不變、00878換股三進二出,"台股盤前要聞 
+
+1.富邦金控(2881-TW)2日舉行2026年第三季法說會，由總經理韓蔚廷主持。金控前9月交出亮眼成績單，稅後純益達1,272.4億元，加計FVOCI權益工具處分利益後，整體對保留盈餘影響數合計達2,499.8億元、每股17.56元，總資產更一舉突破14兆元大關。面對市場高度關注的股利政策，韓蔚廷強調維持一貫目標，將以稅後純益加上OCI股票實現利益的40%至50%作為配發基準。 
+
+2.擁有182萬股民的國泰永續高股息(00878-TW)所追蹤的「MSCI臺灣ESG永續高股息精選30指數」，近期完成半年一次例行成分股審核。本次新增第一金(2892-TW)、永豐金(2890-TW)及群聯(8299-TW)等3檔個股，並刪除中租-KY(5871-TW)及長榮(2603-TW)等2檔成分股，調整結果已於12月1日生效。此次換股再次展現00878兼顧股息率與ESG永續投資理念的",鉅亨網,https://news.cnyes.com/news/id/6677477,8299,0,其他,0.05,1
+gnews:c150ce17dbebd08b,2026-12-03T07:04+08:00,營收：同亨(5490)11月營收2億2200萬元，月增率50.69%，年增率56.97% - 富聯網,,富聯網,https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcTZDUGVqUEs4b1pTeFB1aUk5ZGRlSkJnd056X3N5VHY1NjJtaDZHbnlYN3pXRm8wMzNxc25COWppOHZjaHpFUW13MVpCRDdnVy1fSzBRN1hyNzNTdUFtUjg3YUpqOWxsZlh5TVlxdDVyX1h5YnpkLWZKZVdfaUYxczhZNlZTQTF3?oc=5,5490,2,營收,0.6,1
+gnews:a6a4582fd8ea28ee,2026-12-03T07:18+08:00,個股：仁寶(2324)前進GTC DC 2026，推出 NVIDIA Vera RTX PRO伺服器 - 富聯網,,富聯網,https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQ2c3cFR2VGRycEUwMUI5RWZqalJGMkI2c1J5WmE3REFKR1QxcjdRd29GYjBXd1UzdGRGbXFyaHZGT01LY1ZlN09NRVA0TGlsWXBtc3MxZTgxcVU5LThUZFlBcWlJakltcUdoWnVGVW1JX3RRdTFheHFsdG9qM0J1aEFFX3FtUElG?oc=5,2324,1,訂單客戶,0.4,1
+gnews:4f5b2ebf5b326c68,2026-12-03T08:07+08:00,《通網股》注意股：啟碁 近5日漲18.80% - 富聯網,,富聯網,https://news.google.com/rss/articles/CBMiiAFBVV95cUxORWlzR3RIaGZLems2S2N6UkNYeGhYZDJ6OTctUzI2Ykc2bEViMlZ2TUFxTk9lakRmbDBXcHNDZmN0YzVlNE9rOHd0R0g2dHM0Rjd5bUVzdTRMYzJUX1M0eFhVWE1aY2VJVkN2dVB1cnZERmJBdkxEdlFCTkt5XzdwTHVQMWlVbVAz?oc=5,6285,0,籌碼股權,0.3,1
+gnews:8dc25ded82ce699b,2026-12-03T09:00+08:00,【09:00 即時新聞】同亨(5490)亮燈漲停，主力與外資買盤同步關注 - CMoney投資網誌,,CMoney投資網誌,https://news.google.com/rss/articles/CBMijgFBVV95cUxPLXE2a2JkX092YURTTEx5aUI5VFRoalpDdVp3ZjRvX1pzS3FGS1F1UGloZ3pUTWI2SDU2MzMxdVZ0N1hnSmpsV3VvRE5IYjZyN0NmWkdWRk9iZzYybzJFMGgxRjF5Y09WMGJIaXdrV2d6Y0NpOHpuZm5BYm16VXBhTHY2LTBJQVg3eUdtWVZn?oc=5,5490,1,籌碼股權,0.35,1
+gnews:b46b2fa79031a55d,2026-12-03T09:12+08:00,2376 技嘉 - 再買點，期盼有好運- 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rY2pTMzA1QzlrTWpJMmlpNkgxT3JIZlhkakVKVVlhSGd3bmN2aTV1VFZNdUVJVWhiTGRTdWZOcTF6eTBCSTlXUFBvakQ2RzNxVHFwcDgxUVE?oc=5,2376,0,其他,0.05,1
+gnews:fe59865893022707,2026-12-03T09:20+08:00,3714 富采 - 下市時程出來了嗎 - 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE9YSGZ5dXdtdTd1b3QySWQzazRJcTlRZ2VCM0xHb1ZHaDRtRkpoOGV3eXhRcWZCLU5rR3lqcDRtejFXMEQ0MlZ4ZVBwQVd1Q0tmNHpJU29LV2k?oc=5,3714,0,其他,0.05,1
+cnyes:6678935,2026-12-03T09:35+08:00,〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點,"輝達(NVDA-US)晶片轉運中國受矚，拖累輝達昨(2)日跌逾3%，台積電ADR(TSM-US)同步下挫逾2%，台股今(3)日早盤因台積電下跌，大盤以41212.15點開低，不過在其他電子權值股、PCB及被動元件力挺下，翻紅漲逾200點，早盤最高漲至41620.86點，預估成交量6900億元。 
+
+電子權值股今天漲跌互現，台積電(2330-TW)以2300元開低，約跌0.43%，聯發科(2454-TW)漲逾1%，鴻海(2317-TW)小漲表態。另外，台達電(2308-TW)漲勢凌厲，大漲逾半根停板，日月光(3711-TW)漲逾1%，廣達(2382-TW)、聯電(2303-TW)也都小漲。 
+
+PCB族群今天接棒走揚，載板三雄強攻，欣興(3037-TW)、南電(8046-TW)漲逾半根停板，景碩(3189-TW)則漲逾4%；CCL同箔基板也續強，台光電(2383-TW)、台燿(6274-TW",鉅亨網,https://news.cnyes.com/news/id/6678935,1815,1,產業趨勢,0.2,1
+cnyes:6678935,2026-12-03T09:35+08:00,〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點,"輝達(NVDA-US)晶片轉運中國受矚，拖累輝達昨(2)日跌逾3%，台積電ADR(TSM-US)同步下挫逾2%，台股今(3)日早盤因台積電下跌，大盤以41212.15點開低，不過在其他電子權值股、PCB及被動元件力挺下，翻紅漲逾200點，早盤最高漲至41620.86點，預估成交量6900億元。 
+
+電子權值股今天漲跌互現，台積電(2330-TW)以2300元開低，約跌0.43%，聯發科(2454-TW)漲逾1%，鴻海(2317-TW)小漲表態。另外，台達電(2308-TW)漲勢凌厲，大漲逾半根停板，日月光(3711-TW)漲逾1%，廣達(2382-TW)、聯電(2303-TW)也都小漲。 
+
+PCB族群今天接棒走揚，載板三雄強攻，欣興(3037-TW)、南電(8046-TW)漲逾半根停板，景碩(3189-TW)則漲逾4%；CCL同箔基板也續強，台光電(2383-TW)、台燿(6274-TW",鉅亨網,https://news.cnyes.com/news/id/6678935,2303,0,其他,0.1,1
+cnyes:6678935,2026-12-03T09:35+08:00,〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點,"輝達(NVDA-US)晶片轉運中國受矚，拖累輝達昨(2)日跌逾3%，台積電ADR(TSM-US)同步下挫逾2%，台股今(3)日早盤因台積電下跌，大盤以41212.15點開低，不過在其他電子權值股、PCB及被動元件力挺下，翻紅漲逾200點，早盤最高漲至41620.86點，預估成交量6900億元。 
+
+電子權值股今天漲跌互現，台積電(2330-TW)以2300元開低，約跌0.43%，聯發科(2454-TW)漲逾1%，鴻海(2317-TW)小漲表態。另外，台達電(2308-TW)漲勢凌厲，大漲逾半根停板，日月光(3711-TW)漲逾1%，廣達(2382-TW)、聯電(2303-TW)也都小漲。 
+
+PCB族群今天接棒走揚，載板三雄強攻，欣興(3037-TW)、南電(8046-TW)漲逾半根停板，景碩(3189-TW)則漲逾4%；CCL同箔基板也續強，台光電(2383-TW)、台燿(6274-TW",鉅亨網,https://news.cnyes.com/news/id/6678935,2308,0,其他,0.1,1
+cnyes:6678935,2026-12-03T09:35+08:00,〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點,"輝達(NVDA-US)晶片轉運中國受矚，拖累輝達昨(2)日跌逾3%，台積電ADR(TSM-US)同步下挫逾2%，台股今(3)日早盤因台積電下跌，大盤以41212.15點開低，不過在其他電子權值股、PCB及被動元件力挺下，翻紅漲逾200點，早盤最高漲至41620.86點，預估成交量6900億元。 
+
+電子權值股今天漲跌互現，台積電(2330-TW)以2300元開低，約跌0.43%，聯發科(2454-TW)漲逾1%，鴻海(2317-TW)小漲表態。另外，台達電(2308-TW)漲勢凌厲，大漲逾半根停板，日月光(3711-TW)漲逾1%，廣達(2382-TW)、聯電(2303-TW)也都小漲。 
+
+PCB族群今天接棒走揚，載板三雄強攻，欣興(3037-TW)、南電(8046-TW)漲逾半根停板，景碩(3189-TW)則漲逾4%；CCL同箔基板也續強，台光電(2383-TW)、台燿(6274-TW",鉅亨網,https://news.cnyes.com/news/id/6678935,2317,0,其他,0.1,1
+cnyes:6678935,2026-12-03T09:35+08:00,〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點,"輝達(NVDA-US)晶片轉運中國受矚，拖累輝達昨(2)日跌逾3%，台積電ADR(TSM-US)同步下挫逾2%，台股今(3)日早盤因台積電下跌，大盤以41212.15點開低，不過在其他電子權值股、PCB及被動元件力挺下，翻紅漲逾200點，早盤最高漲至41620.86點，預估成交量6900億元。 
+
+電子權值股今天漲跌互現，台積電(2330-TW)以2300元開低，約跌0.43%，聯發科(2454-TW)漲逾1%，鴻海(2317-TW)小漲表態。另外，台達電(2308-TW)漲勢凌厲，大漲逾半根停板，日月光(3711-TW)漲逾1%，廣達(2382-TW)、聯電(2303-TW)也都小漲。 
+
+PCB族群今天接棒走揚，載板三雄強攻，欣興(3037-TW)、南電(8046-TW)漲逾半根停板，景碩(3189-TW)則漲逾4%；CCL同箔基板也續強，台光電(2383-TW)、台燿(6274-TW",鉅亨網,https://news.cnyes.com/news/id/6678935,2327,1,產業趨勢,0.2,1
+cnyes:6678935,2026-12-03T09:35+08:00,〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點,"輝達(NVDA-US)晶片轉運中國受矚，拖累輝達昨(2)日跌逾3%，台積電ADR(TSM-US)同步下挫逾2%，台股今(3)日早盤因台積電下跌，大盤以41212.15點開低，不過在其他電子權值股、PCB及被動元件力挺下，翻紅漲逾200點，早盤最高漲至41620.86點，預估成交量6900億元。 
+
+電子權值股今天漲跌互現，台積電(2330-TW)以2300元開低，約跌0.43%，聯發科(2454-TW)漲逾1%，鴻海(2317-TW)小漲表態。另外，台達電(2308-TW)漲勢凌厲，大漲逾半根停板，日月光(3711-TW)漲逾1%，廣達(2382-TW)、聯電(2303-TW)也都小漲。 
+
+PCB族群今天接棒走揚，載板三雄強攻，欣興(3037-TW)、南電(8046-TW)漲逾半根停板，景碩(3189-TW)則漲逾4%；CCL同箔基板也續強，台光電(2383-TW)、台燿(6274-TW",鉅亨網,https://news.cnyes.com/news/id/6678935,2330,-1,政策法規,0.4,1
+cnyes:6678935,2026-12-03T09:35+08:00,〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點,"輝達(NVDA-US)晶片轉運中國受矚，拖累輝達昨(2)日跌逾3%，台積電ADR(TSM-US)同步下挫逾2%，台股今(3)日早盤因台積電下跌，大盤以41212.15點開低，不過在其他電子權值股、PCB及被動元件力挺下，翻紅漲逾200點，早盤最高漲至41620.86點，預估成交量6900億元。 
+
+電子權值股今天漲跌互現，台積電(2330-TW)以2300元開低，約跌0.43%，聯發科(2454-TW)漲逾1%，鴻海(2317-TW)小漲表態。另外，台達電(2308-TW)漲勢凌厲，大漲逾半根停板，日月光(3711-TW)漲逾1%，廣達(2382-TW)、聯電(2303-TW)也都小漲。 
+
+PCB族群今天接棒走揚，載板三雄強攻，欣興(3037-TW)、南電(8046-TW)漲逾半根停板，景碩(3189-TW)則漲逾4%；CCL同箔基板也續強，台光電(2383-TW)、台燿(6274-TW",鉅亨網,https://news.cnyes.com/news/id/6678935,2382,0,其他,0.1,1
+cnyes:6678935,2026-12-03T09:35+08:00,〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點,"輝達(NVDA-US)晶片轉運中國受矚，拖累輝達昨(2)日跌逾3%，台積電ADR(TSM-US)同步下挫逾2%，台股今(3)日早盤因台積電下跌，大盤以41212.15點開低，不過在其他電子權值股、PCB及被動元件力挺下，翻紅漲逾200點，早盤最高漲至41620.86點，預估成交量6900億元。 
+
+電子權值股今天漲跌互現，台積電(2330-TW)以2300元開低，約跌0.43%，聯發科(2454-TW)漲逾1%，鴻海(2317-TW)小漲表態。另外，台達電(2308-TW)漲勢凌厲，大漲逾半根停板，日月光(3711-TW)漲逾1%，廣達(2382-TW)、聯電(2303-TW)也都小漲。 
+
+PCB族群今天接棒走揚，載板三雄強攻，欣興(3037-TW)、南電(8046-TW)漲逾半根停板，景碩(3189-TW)則漲逾4%；CCL同箔基板也續強，台光電(2383-TW)、台燿(6274-TW",鉅亨網,https://news.cnyes.com/news/id/6678935,2383,1,產業趨勢,0.3,1
+cnyes:6678935,2026-12-03T09:35+08:00,〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點,"輝達(NVDA-US)晶片轉運中國受矚，拖累輝達昨(2)日跌逾3%，台積電ADR(TSM-US)同步下挫逾2%，台股今(3)日早盤因台積電下跌，大盤以41212.15點開低，不過在其他電子權值股、PCB及被動元件力挺下，翻紅漲逾200點，早盤最高漲至41620.86點，預估成交量6900億元。 
+
+電子權值股今天漲跌互現，台積電(2330-TW)以2300元開低，約跌0.43%，聯發科(2454-TW)漲逾1%，鴻海(2317-TW)小漲表態。另外，台達電(2308-TW)漲勢凌厲，大漲逾半根停板，日月光(3711-TW)漲逾1%，廣達(2382-TW)、聯電(2303-TW)也都小漲。 
+
+PCB族群今天接棒走揚，載板三雄強攻，欣興(3037-TW)、南電(8046-TW)漲逾半根停板，景碩(3189-TW)則漲逾4%；CCL同箔基板也續強，台光電(2383-TW)、台燿(6274-TW",鉅亨網,https://news.cnyes.com/news/id/6678935,2454,0,其他,0.1,1
+cnyes:6678935,2026-12-03T09:35+08:00,〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點,"輝達(NVDA-US)晶片轉運中國受矚，拖累輝達昨(2)日跌逾3%，台積電ADR(TSM-US)同步下挫逾2%，台股今(3)日早盤因台積電下跌，大盤以41212.15點開低，不過在其他電子權值股、PCB及被動元件力挺下，翻紅漲逾200點，早盤最高漲至41620.86點，預估成交量6900億元。 
+
+電子權值股今天漲跌互現，台積電(2330-TW)以2300元開低，約跌0.43%，聯發科(2454-TW)漲逾1%，鴻海(2317-TW)小漲表態。另外，台達電(2308-TW)漲勢凌厲，大漲逾半根停板，日月光(3711-TW)漲逾1%，廣達(2382-TW)、聯電(2303-TW)也都小漲。 
+
+PCB族群今天接棒走揚，載板三雄強攻，欣興(3037-TW)、南電(8046-TW)漲逾半根停板，景碩(3189-TW)則漲逾4%；CCL同箔基板也續強，台光電(2383-TW)、台燿(6274-TW",鉅亨網,https://news.cnyes.com/news/id/6678935,2472,1,產業趨勢,0.2,1
+cnyes:6678935,2026-12-03T09:35+08:00,〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點,"輝達(NVDA-US)晶片轉運中國受矚，拖累輝達昨(2)日跌逾3%，台積電ADR(TSM-US)同步下挫逾2%，台股今(3)日早盤因台積電下跌，大盤以41212.15點開低，不過在其他電子權值股、PCB及被動元件力挺下，翻紅漲逾200點，早盤最高漲至41620.86點，預估成交量6900億元。 
+
+電子權值股今天漲跌互現，台積電(2330-TW)以2300元開低，約跌0.43%，聯發科(2454-TW)漲逾1%，鴻海(2317-TW)小漲表態。另外，台達電(2308-TW)漲勢凌厲，大漲逾半根停板，日月光(3711-TW)漲逾1%，廣達(2382-TW)、聯電(2303-TW)也都小漲。 
+
+PCB族群今天接棒走揚，載板三雄強攻，欣興(3037-TW)、南電(8046-TW)漲逾半根停板，景碩(3189-TW)則漲逾4%；CCL同箔基板也續強，台光電(2383-TW)、台燿(6274-TW",鉅亨網,https://news.cnyes.com/news/id/6678935,2492,1,產業趨勢,0.2,1
+cnyes:6678935,2026-12-03T09:35+08:00,〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點,"輝達(NVDA-US)晶片轉運中國受矚，拖累輝達昨(2)日跌逾3%，台積電ADR(TSM-US)同步下挫逾2%，台股今(3)日早盤因台積電下跌，大盤以41212.15點開低，不過在其他電子權值股、PCB及被動元件力挺下，翻紅漲逾200點，早盤最高漲至41620.86點，預估成交量6900億元。 
+
+電子權值股今天漲跌互現，台積電(2330-TW)以2300元開低，約跌0.43%，聯發科(2454-TW)漲逾1%，鴻海(2317-TW)小漲表態。另外，台達電(2308-TW)漲勢凌厲，大漲逾半根停板，日月光(3711-TW)漲逾1%，廣達(2382-TW)、聯電(2303-TW)也都小漲。 
+
+PCB族群今天接棒走揚，載板三雄強攻，欣興(3037-TW)、南電(8046-TW)漲逾半根停板，景碩(3189-TW)則漲逾4%；CCL同箔基板也續強，台光電(2383-TW)、台燿(6274-TW",鉅亨網,https://news.cnyes.com/news/id/6678935,3026,1,產業趨勢,0.2,1
+cnyes:6678935,2026-12-03T09:35+08:00,〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點,"輝達(NVDA-US)晶片轉運中國受矚，拖累輝達昨(2)日跌逾3%，台積電ADR(TSM-US)同步下挫逾2%，台股今(3)日早盤因台積電下跌，大盤以41212.15點開低，不過在其他電子權值股、PCB及被動元件力挺下，翻紅漲逾200點，早盤最高漲至41620.86點，預估成交量6900億元。 
+
+電子權值股今天漲跌互現，台積電(2330-TW)以2300元開低，約跌0.43%，聯發科(2454-TW)漲逾1%，鴻海(2317-TW)小漲表態。另外，台達電(2308-TW)漲勢凌厲，大漲逾半根停板，日月光(3711-TW)漲逾1%，廣達(2382-TW)、聯電(2303-TW)也都小漲。 
+
+PCB族群今天接棒走揚，載板三雄強攻，欣興(3037-TW)、南電(8046-TW)漲逾半根停板，景碩(3189-TW)則漲逾4%；CCL同箔基板也續強，台光電(2383-TW)、台燿(6274-TW",鉅亨網,https://news.cnyes.com/news/id/6678935,3037,1,產業趨勢,0.3,1
+cnyes:6678935,2026-12-03T09:35+08:00,〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點,"輝達(NVDA-US)晶片轉運中國受矚，拖累輝達昨(2)日跌逾3%，台積電ADR(TSM-US)同步下挫逾2%，台股今(3)日早盤因台積電下跌，大盤以41212.15點開低，不過在其他電子權值股、PCB及被動元件力挺下，翻紅漲逾200點，早盤最高漲至41620.86點，預估成交量6900億元。 
+
+電子權值股今天漲跌互現，台積電(2330-TW)以2300元開低，約跌0.43%，聯發科(2454-TW)漲逾1%，鴻海(2317-TW)小漲表態。另外，台達電(2308-TW)漲勢凌厲，大漲逾半根停板，日月光(3711-TW)漲逾1%，廣達(2382-TW)、聯電(2303-TW)也都小漲。 
+
+PCB族群今天接棒走揚，載板三雄強攻，欣興(3037-TW)、南電(8046-TW)漲逾半根停板，景碩(3189-TW)則漲逾4%；CCL同箔基板也續強，台光電(2383-TW)、台燿(6274-TW",鉅亨網,https://news.cnyes.com/news/id/6678935,3189,1,產業趨勢,0.3,1
+cnyes:6678935,2026-12-03T09:35+08:00,〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點,"輝達(NVDA-US)晶片轉運中國受矚，拖累輝達昨(2)日跌逾3%，台積電ADR(TSM-US)同步下挫逾2%，台股今(3)日早盤因台積電下跌，大盤以41212.15點開低，不過在其他電子權值股、PCB及被動元件力挺下，翻紅漲逾200點，早盤最高漲至41620.86點，預估成交量6900億元。 
+
+電子權值股今天漲跌互現，台積電(2330-TW)以2300元開低，約跌0.43%，聯發科(2454-TW)漲逾1%，鴻海(2317-TW)小漲表態。另外，台達電(2308-TW)漲勢凌厲，大漲逾半根停板，日月光(3711-TW)漲逾1%，廣達(2382-TW)、聯電(2303-TW)也都小漲。 
+
+PCB族群今天接棒走揚，載板三雄強攻，欣興(3037-TW)、南電(8046-TW)漲逾半根停板，景碩(3189-TW)則漲逾4%；CCL同箔基板也續強，台光電(2383-TW)、台燿(6274-TW",鉅亨網,https://news.cnyes.com/news/id/6678935,3711,0,其他,0.1,1
+cnyes:6678935,2026-12-03T09:35+08:00,〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點,"輝達(NVDA-US)晶片轉運中國受矚，拖累輝達昨(2)日跌逾3%，台積電ADR(TSM-US)同步下挫逾2%，台股今(3)日早盤因台積電下跌，大盤以41212.15點開低，不過在其他電子權值股、PCB及被動元件力挺下，翻紅漲逾200點，早盤最高漲至41620.86點，預估成交量6900億元。 
+
+電子權值股今天漲跌互現，台積電(2330-TW)以2300元開低，約跌0.43%，聯發科(2454-TW)漲逾1%，鴻海(2317-TW)小漲表態。另外，台達電(2308-TW)漲勢凌厲，大漲逾半根停板，日月光(3711-TW)漲逾1%，廣達(2382-TW)、聯電(2303-TW)也都小漲。 
+
+PCB族群今天接棒走揚，載板三雄強攻，欣興(3037-TW)、南電(8046-TW)漲逾半根停板，景碩(3189-TW)則漲逾4%；CCL同箔基板也續強，台光電(2383-TW)、台燿(6274-TW",鉅亨網,https://news.cnyes.com/news/id/6678935,6274,1,產業趨勢,0.3,1
+cnyes:6678935,2026-12-03T09:35+08:00,〈台股開盤〉台積電休息 PCB及被動元件出手相挺 開低後翻紅漲逾200點,"輝達(NVDA-US)晶片轉運中國受矚，拖累輝達昨(2)日跌逾3%，台積電ADR(TSM-US)同步下挫逾2%，台股今(3)日早盤因台積電下跌，大盤以41212.15點開低，不過在其他電子權值股、PCB及被動元件力挺下，翻紅漲逾200點，早盤最高漲至41620.86點，預估成交量6900億元。 
+
+電子權值股今天漲跌互現，台積電(2330-TW)以2300元開低，約跌0.43%，聯發科(2454-TW)漲逾1%，鴻海(2317-TW)小漲表態。另外，台達電(2308-TW)漲勢凌厲，大漲逾半根停板，日月光(3711-TW)漲逾1%，廣達(2382-TW)、聯電(2303-TW)也都小漲。 
+
+PCB族群今天接棒走揚，載板三雄強攻，欣興(3037-TW)、南電(8046-TW)漲逾半根停板，景碩(3189-TW)則漲逾4%；CCL同箔基板也續強，台光電(2383-TW)、台燿(6274-TW",鉅亨網,https://news.cnyes.com/news/id/6678935,8046,1,產業趨勢,0.3,1
+gnews:8c1b66526c65bae7,2026-12-03T09:46+08:00,中國記憶體追兵殺到！長鑫傳量產32Gb DDR5　南亞科一度跌逾2% - ETtoday財經雲,,ETtoday財經雲,https://news.google.com/rss/articles/CBMiUkFVX3lxTE40RTVnbnFEOF9GYUZKU2d6WlNXWVJUWkdyYjluTG5XcWdJS1JOYmR1UXAtcFlYbXRad0MtT01QUE95NFYyc3lUSE10U2RieXRnYkHSAVBBVV95cUxNdkVnMzhMSXdLbzVNQzljQUsyNGlBcS1NRzdHZWdMRVRrS2piQThFQlpZN3lkclc3amdwaFh0NWMtbDNLMWJhMElFVUxQbE1hNw?oc=5,2408,-1,產業趨勢,0.6,1
+gnews:e7d3160645e20df6,2026-12-03T09:55+08:00,2376 技嘉 - 技嘉說少接一些訂單不然營收跟獲利會更厲害11月再創新高- 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE0xZnFrQUpQNlNUUGRnREp2c01rY2hqTHlHRFRpckt5WGR1RERnS2J6WEJyMHZTQm0tc0tpTUpRS2VLS3BqbzZRRGVONzcxUGg2eU9ocnE4amY?oc=5,2376,1,營收,0.4,1
+cnyes:6679013,2026-12-03T10:42+08:00,愛立信攜手聯發科技、T-Mobile 完成全球首例跨供應商Pre-6G聯合實地測試,"聯發科、愛立信攜手T-Mobile完成全球首例跨供應商Pre-6G OTA測試。
+採400 MHz通道頻寬，下載峰值逾5Gbps、上傳逾2Gbps，端到端最低延遲僅4毫秒。
+三方驗證晶片到網路互通能力，為6G商用化、Physical AI與XR/AR等應用奠基。",鉅亨網,https://news.cnyes.com/news/id/6679013,2454,1,產業趨勢,0.5,1
+cnyes:6679024,2026-12-03T10:49+08:00,〈焦點股〉多檔資安股齊亮漲停燈 新主流族群逐漸成形,"AI應用與AI自動攻擊帶動資安需求升溫，多家資服業者看好市場成長，資安概念股齊噴，中華資安、安碁資訊等亮漲停。
+東捷資訊協助保瑞藥業升級SAP Cloud ERP Private。
+法人樂觀看零壹上半年網路與資安韌性業務占比已達48%。",鉅亨網,https://news.cnyes.com/news/id/6679024,6690,1,產業趨勢,0.6,1
+cnyes:6679024,2026-12-03T10:49+08:00,〈焦點股〉多檔資安股齊亮漲停燈 新主流族群逐漸成形,"AI應用與AI自動攻擊帶動資安需求升溫，多家資服業者看好市場成長，資安概念股齊噴，中華資安、安碁資訊等亮漲停。
+東捷資訊協助保瑞藥業升級SAP Cloud ERP Private。
+法人樂觀看零壹上半年網路與資安韌性業務占比已達48%。",鉅亨網,https://news.cnyes.com/news/id/6679024,6902,1,產業趨勢,0.3,1
+cnyes:6679024,2026-12-03T10:49+08:00,〈焦點股〉多檔資安股齊亮漲停燈 新主流族群逐漸成形,"AI應用與AI自動攻擊帶動資安需求升溫，多家資服業者看好市場成長，資安概念股齊噴，中華資安、安碁資訊等亮漲停。
+東捷資訊協助保瑞藥業升級SAP Cloud ERP Private。
+法人樂觀看零壹上半年網路與資安韌性業務占比已達48%。",鉅亨網,https://news.cnyes.com/news/id/6679024,7765,1,產業趨勢,0.6,1
+cnyes:6679024,2026-12-03T10:49+08:00,〈焦點股〉多檔資安股齊亮漲停燈 新主流族群逐漸成形,"AI應用與AI自動攻擊帶動資安需求升溫，多家資服業者看好市場成長，資安概念股齊噴，中華資安、安碁資訊等亮漲停。
+東捷資訊協助保瑞藥業升級SAP Cloud ERP Private。
+法人樂觀看零壹上半年網路與資安韌性業務占比已達48%。",鉅亨網,https://news.cnyes.com/news/id/6679024,7823,1,產業趨勢,0.4,1
+gnews:30d06d62b851c309,2026-12-03T11:29+08:00,宏碁加拿大 PC 於第3季居冠 逆勢成長展現強勁動能 - 經濟日報,,經濟日報,https://news.google.com/rss/articles/CBMiWkFVX3lxTE5MeWtJTjYzU0RVR19Bc2owaGhPOXJqV2ZWb3ZrVFhJbVFjT0hXV052SXNuTmVESmdXZmVZVFFUbHFhODdocmItR0hJWmpscmxQay1YRklqVzNEd9IBX0FVX3lxTE82ZUtTUktZYWtGMl9vdzhKMVExM0tkYWZib3B3a3VQdzZPNW90NkZ5cGllT1ZVYVVtalJUNE5XbUNfNi1IdGNMMm5YTGxqWktaWFVqQk0yRE5zOWU2Mmx3?oc=5,2353,1,其他,0.4,1
+gnews:911f6bb4fcce819e,2026-12-03T11:34+08:00,【11:33 即時新聞】聯光通(4903)亮燈漲停，AI光通訊新產線成盤中焦點 - CMoney投資網誌,,CMoney投資網誌,https://news.google.com/rss/articles/CBMijgFBVV95cUxQZzBIQ3Vnb2xxOEJTaDlUVHNya1JveWFlNGs3NTNsVzJkckxNNEZEc0w2ZU8xSm81WGJZXy1zTGJuOW5ZOWU1WjgzX1JMazJTeFJIRDFSRzA3OXpxLXQyTU9vZUNRWHR5RkhsUWFfUjlMc0UwMU5OQ0NYQkdLNDVidi1jOXZLS3pvVUQyMDVB?oc=5,4903,1,產能擴產,0.6,1
+cnyes:6679086,2026-12-03T11:59+08:00,《價值型投資 最新產業研究報告》欣興 (3037-TW) 大尺寸載板需求走強，光復二廠接續擴產,"欣興盤中亮燈漲停，股價自追蹤以來漲幅達72%。
+第三季營收526.5億元創新高，毛利率升至28.85%；10月營收189.86億元、年增近七成。
+高階ABF載板需求帶動出貨與調價，光復二廠分批擴產、楊梅二廠接續擴充。",鉅亨網,https://news.cnyes.com/news/id/6679086,3037,2,產能擴產,0.8,1
+cnyes:6677481,2026-12-03T12:26+08:00,〈焦點股〉雙鴻GPU及ASIC雙引擎齊發力 漲停打開拚站回月線,"雙鴻(3324-TW)持續受惠AI發展帶動水冷散熱需求成長，GPU及ASIC展望正面，預期明年營收成長幅度將優於今年，激勵雙鴻今(3)日股價表現亮眼，雖漲停打開，仍大漲逾半根停板，力拚收復月線關卡。 
+
+雙鴻今天早盤以895元開高走高，盤中一度亮燈漲停鎖死983元，雖隨後打開，截至午盤，仍大漲逾半根停板，股價暫報961元，漲幅超過7%，站回900元關卡，力拚收復月線，成交量超過6000張。 
+
+雙鴻指出，GPU產品方面，除分歧管(manifold)產品穩健，且其水冷板(cold plate)重回輝達(NVDA-US)供應鏈，展望正向。ASIC產品部分，今年前三季貢獻趨近於零，不過第四季起CSP客戶開始貢獻，預期本月單月ASIC營收比重將提升到20至30%。 
+
+雙鴻表示，隨著明年ASIC新專案陸續加入，預期ASIC營收占比將過半，超越GPU。整體而言，明年水冷散熱營收比重上看80%。 
+
+",鉅亨網,https://news.cnyes.com/news/id/6677481,3017,1,產業趨勢,0.3,1
+cnyes:6677481,2026-12-03T12:26+08:00,〈焦點股〉雙鴻GPU及ASIC雙引擎齊發力 漲停打開拚站回月線,"雙鴻(3324-TW)持續受惠AI發展帶動水冷散熱需求成長，GPU及ASIC展望正面，預期明年營收成長幅度將優於今年，激勵雙鴻今(3)日股價表現亮眼，雖漲停打開，仍大漲逾半根停板，力拚收復月線關卡。 
+
+雙鴻今天早盤以895元開高走高，盤中一度亮燈漲停鎖死983元，雖隨後打開，截至午盤，仍大漲逾半根停板，股價暫報961元，漲幅超過7%，站回900元關卡，力拚收復月線，成交量超過6000張。 
+
+雙鴻指出，GPU產品方面，除分歧管(manifold)產品穩健，且其水冷板(cold plate)重回輝達(NVDA-US)供應鏈，展望正向。ASIC產品部分，今年前三季貢獻趨近於零，不過第四季起CSP客戶開始貢獻，預期本月單月ASIC營收比重將提升到20至30%。 
+
+雙鴻表示，隨著明年ASIC新專案陸續加入，預期ASIC營收占比將過半，超越GPU。整體而言，明年水冷散熱營收比重上看80%。 
+
+",鉅亨網,https://news.cnyes.com/news/id/6677481,3324,1,法說展望,0.7,1
+cnyes:6677481,2026-12-03T12:26+08:00,〈焦點股〉雙鴻GPU及ASIC雙引擎齊發力 漲停打開拚站回月線,"雙鴻(3324-TW)持續受惠AI發展帶動水冷散熱需求成長，GPU及ASIC展望正面，預期明年營收成長幅度將優於今年，激勵雙鴻今(3)日股價表現亮眼，雖漲停打開，仍大漲逾半根停板，力拚收復月線關卡。 
+
+雙鴻今天早盤以895元開高走高，盤中一度亮燈漲停鎖死983元，雖隨後打開，截至午盤，仍大漲逾半根停板，股價暫報961元，漲幅超過7%，站回900元關卡，力拚收復月線，成交量超過6000張。 
+
+雙鴻指出，GPU產品方面，除分歧管(manifold)產品穩健，且其水冷板(cold plate)重回輝達(NVDA-US)供應鏈，展望正向。ASIC產品部分，今年前三季貢獻趨近於零，不過第四季起CSP客戶開始貢獻，預期本月單月ASIC營收比重將提升到20至30%。 
+
+雙鴻表示，隨著明年ASIC新專案陸續加入，預期ASIC營收占比將過半，超越GPU。整體而言，明年水冷散熱營收比重上看80%。 
+
+",鉅亨網,https://news.cnyes.com/news/id/6677481,3653,1,產業趨勢,0.3,1
+gnews:94eccb28c57b73ca,2026-12-03T12:57+08:00,佳世達醫療2027拚雙位數增，短期營收目標達500億 - MoneyDJ,,MoneyDJ,https://news.google.com/rss/articles/CBMikgFBVV95cUxQUGlSYVR1RThSbnlWa3Y5czUzc0JuMWR6Q0l6M25WZ3VFLUZERUgzVDZPandOQlZ6RUQxbXVJbXN2YkZMM1hLdlBJLWQtRHc2OFZJS3dnYmNEU3VrdnJVaTFjdGJJRkxnb085TmNpRktieS14ajNwclAzUGxKaVpYam4wOGdkRUt0X3RUMUhFdTF3dw?oc=5,2352,1,法說展望,0.6,1
+cnyes:6679161,2026-12-03T13:16+08:00,〈焦點股〉矽光子題材齊發光！ 聯亞、華星光4檔亮燈漲停領光通訊臉紅上揚,"AI資料中心需求升溫，聯亞、波若威、華星光、光環等矽光子概念股盤中亮燈漲停。
+光聖、上詮、聯鈞、前鼎、眾達-KY等逾8檔相關個股，也強漲超過半根停板。
+研調指Hyperscaler今年轉向1.6T光通訊，2028年導入CPO；法人看好相關供應鏈受惠。",鉅亨網,https://news.cnyes.com/news/id/6679161,2330,0,產業趨勢,0.1,1
+cnyes:6679161,2026-12-03T13:16+08:00,〈焦點股〉矽光子題材齊發光！ 聯亞、華星光4檔亮燈漲停領光通訊臉紅上揚,"AI資料中心需求升溫，聯亞、波若威、華星光、光環等矽光子概念股盤中亮燈漲停。
+光聖、上詮、聯鈞、前鼎、眾達-KY等逾8檔相關個股，也強漲超過半根停板。
+研調指Hyperscaler今年轉向1.6T光通訊，2028年導入CPO；法人看好相關供應鏈受惠。",鉅亨網,https://news.cnyes.com/news/id/6679161,3081,2,產業趨勢,0.7,1
+cnyes:6679161,2026-12-03T13:16+08:00,〈焦點股〉矽光子題材齊發光！ 聯亞、華星光4檔亮燈漲停領光通訊臉紅上揚,"AI資料中心需求升溫，聯亞、波若威、華星光、光環等矽光子概念股盤中亮燈漲停。
+光聖、上詮、聯鈞、前鼎、眾達-KY等逾8檔相關個股，也強漲超過半根停板。
+研調指Hyperscaler今年轉向1.6T光通訊，2028年導入CPO；法人看好相關供應鏈受惠。",鉅亨網,https://news.cnyes.com/news/id/6679161,3163,2,產業趨勢,0.7,1
+cnyes:6679161,2026-12-03T13:16+08:00,〈焦點股〉矽光子題材齊發光！ 聯亞、華星光4檔亮燈漲停領光通訊臉紅上揚,"AI資料中心需求升溫，聯亞、波若威、華星光、光環等矽光子概念股盤中亮燈漲停。
+光聖、上詮、聯鈞、前鼎、眾達-KY等逾8檔相關個股，也強漲超過半根停板。
+研調指Hyperscaler今年轉向1.6T光通訊，2028年導入CPO；法人看好相關供應鏈受惠。",鉅亨網,https://news.cnyes.com/news/id/6679161,3234,2,產業趨勢,0.7,1
+cnyes:6679161,2026-12-03T13:16+08:00,〈焦點股〉矽光子題材齊發光！ 聯亞、華星光4檔亮燈漲停領光通訊臉紅上揚,"AI資料中心需求升溫，聯亞、波若威、華星光、光環等矽光子概念股盤中亮燈漲停。
+光聖、上詮、聯鈞、前鼎、眾達-KY等逾8檔相關個股，也強漲超過半根停板。
+研調指Hyperscaler今年轉向1.6T光通訊，2028年導入CPO；法人看好相關供應鏈受惠。",鉅亨網,https://news.cnyes.com/news/id/6679161,3363,1,產業趨勢,0.5,1
+cnyes:6679161,2026-12-03T13:16+08:00,〈焦點股〉矽光子題材齊發光！ 聯亞、華星光4檔亮燈漲停領光通訊臉紅上揚,"AI資料中心需求升溫，聯亞、波若威、華星光、光環等矽光子概念股盤中亮燈漲停。
+光聖、上詮、聯鈞、前鼎、眾達-KY等逾8檔相關個股，也強漲超過半根停板。
+研調指Hyperscaler今年轉向1.6T光通訊，2028年導入CPO；法人看好相關供應鏈受惠。",鉅亨網,https://news.cnyes.com/news/id/6679161,3450,1,產業趨勢,0.5,1
+cnyes:6679161,2026-12-03T13:16+08:00,〈焦點股〉矽光子題材齊發光！ 聯亞、華星光4檔亮燈漲停領光通訊臉紅上揚,"AI資料中心需求升溫，聯亞、波若威、華星光、光環等矽光子概念股盤中亮燈漲停。
+光聖、上詮、聯鈞、前鼎、眾達-KY等逾8檔相關個股，也強漲超過半根停板。
+研調指Hyperscaler今年轉向1.6T光通訊，2028年導入CPO；法人看好相關供應鏈受惠。",鉅亨網,https://news.cnyes.com/news/id/6679161,4908,1,產業趨勢,0.5,1
+cnyes:6679161,2026-12-03T13:16+08:00,〈焦點股〉矽光子題材齊發光！ 聯亞、華星光4檔亮燈漲停領光通訊臉紅上揚,"AI資料中心需求升溫，聯亞、波若威、華星光、光環等矽光子概念股盤中亮燈漲停。
+光聖、上詮、聯鈞、前鼎、眾達-KY等逾8檔相關個股，也強漲超過半根停板。
+研調指Hyperscaler今年轉向1.6T光通訊，2028年導入CPO；法人看好相關供應鏈受惠。",鉅亨網,https://news.cnyes.com/news/id/6679161,4971,1,產業趨勢,0.4,1
+cnyes:6679161,2026-12-03T13:16+08:00,〈焦點股〉矽光子題材齊發光！ 聯亞、華星光4檔亮燈漲停領光通訊臉紅上揚,"AI資料中心需求升溫，聯亞、波若威、華星光、光環等矽光子概念股盤中亮燈漲停。
+光聖、上詮、聯鈞、前鼎、眾達-KY等逾8檔相關個股，也強漲超過半根停板。
+研調指Hyperscaler今年轉向1.6T光通訊，2028年導入CPO；法人看好相關供應鏈受惠。",鉅亨網,https://news.cnyes.com/news/id/6679161,4977,1,產業趨勢,0.5,1
+cnyes:6679161,2026-12-03T13:16+08:00,〈焦點股〉矽光子題材齊發光！ 聯亞、華星光4檔亮燈漲停領光通訊臉紅上揚,"AI資料中心需求升溫，聯亞、波若威、華星光、光環等矽光子概念股盤中亮燈漲停。
+光聖、上詮、聯鈞、前鼎、眾達-KY等逾8檔相關個股，也強漲超過半根停板。
+研調指Hyperscaler今年轉向1.6T光通訊，2028年導入CPO；法人看好相關供應鏈受惠。",鉅亨網,https://news.cnyes.com/news/id/6679161,4979,2,產業趨勢,0.7,1
+cnyes:6679161,2026-12-03T13:16+08:00,〈焦點股〉矽光子題材齊發光！ 聯亞、華星光4檔亮燈漲停領光通訊臉紅上揚,"AI資料中心需求升溫，聯亞、波若威、華星光、光環等矽光子概念股盤中亮燈漲停。
+光聖、上詮、聯鈞、前鼎、眾達-KY等逾8檔相關個股，也強漲超過半根停板。
+研調指Hyperscaler今年轉向1.6T光通訊，2028年導入CPO；法人看好相關供應鏈受惠。",鉅亨網,https://news.cnyes.com/news/id/6679161,4991,1,產業趨勢,0.4,1
+cnyes:6679161,2026-12-03T13:16+08:00,〈焦點股〉矽光子題材齊發光！ 聯亞、華星光4檔亮燈漲停領光通訊臉紅上揚,"AI資料中心需求升溫，聯亞、波若威、華星光、光環等矽光子概念股盤中亮燈漲停。
+光聖、上詮、聯鈞、前鼎、眾達-KY等逾8檔相關個股，也強漲超過半根停板。
+研調指Hyperscaler今年轉向1.6T光通訊，2028年導入CPO；法人看好相關供應鏈受惠。",鉅亨網,https://news.cnyes.com/news/id/6679161,6426,1,產業趨勢,0.4,1
+cnyes:6679161,2026-12-03T13:16+08:00,〈焦點股〉矽光子題材齊發光！ 聯亞、華星光4檔亮燈漲停領光通訊臉紅上揚,"AI資料中心需求升溫，聯亞、波若威、華星光、光環等矽光子概念股盤中亮燈漲停。
+光聖、上詮、聯鈞、前鼎、眾達-KY等逾8檔相關個股，也強漲超過半根停板。
+研調指Hyperscaler今年轉向1.6T光通訊，2028年導入CPO；法人看好相關供應鏈受惠。",鉅亨網,https://news.cnyes.com/news/id/6679161,6442,1,產業趨勢,0.5,1
+gnews:50b66d92c4988aa3,2026-12-03T13:27+08:00,佳世達2027拚增百家藥局，3醫療業務同步成長 - 台股 - 新聞 - MoneyDJ,,MoneyDJ,https://news.google.com/rss/articles/CBMiggFBVV95cUxQeGZwekRqbzFVaUFyZW1KeXR3YUdaV2xGTVpjbU15MmdJRm5YYVhkVG11OEtyeW55THVWYnYxSmwwbTduajhiTC14S2dxdDBYam5zYmxlcjR4TGxNNjVjX1ZteUkzMEJad05nM2dUQ0FBZHQtcWZnVUQ0SE5EbG1Xak5B?oc=5,2352,1,法說展望,0.35,1
+gnews:f50253ac437ade93,2026-12-03T13:27+08:00,佳世達2027拚增百家藥局，3醫療業務同步成長- 新聞 - MoneyDJ,,MoneyDJ,https://news.google.com/rss/articles/CBMikgFBVV95cUxOYVJZSmo4MmluSkdOM24yTWptRk1YSkpQWHR3bU1BZW5fcXRmOUMxcmxCWGtDZGVsQUN1MHRDRURUa1JJdG5fbnUxa2NRQlU5WGowbVdDRU5EaDJqZzhJTWVjSlhDR3Fkb09qVXVfRUdWLWVYZnVFb2EtQjBKTWNGU1BkNkR1SnJyUVdMUGJaOWlOdw?oc=5,2352,1,法說展望,0.5,1
+gnews:daeb2fbe45b66c0a,2026-12-03T13:38+08:00,佳世達醫療事業明年維持雙位數成長- 產業 - 工商時報,,工商時報,https://news.google.com/rss/articles/CBMiX0FVX3lxTE1VcUwyMGFNbzhtcE1td0w4OFdPM190c0VWMEY1THB3X1V0UHkxdmVFN2J2elgzZFotMjZwd211R3JLLUs2blBhdHMxQmt3Nkd4Z1M1S1prUVJhdXM1R0ZV?oc=5,2352,1,法說展望,0.35,1
+gnews:624bf392aaf672b0,2026-12-03T13:44+08:00,2344 華邦電- 🥰黃仁勳將向參議員強調，輝達從未「明知故犯」將受管制的先進- 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Jd3h6WUNYNXZ0STlDWFk3cl9nUjl3NGZPZHd1RFNTd29RN0ZhZ2NjdDB3Ukw5Z2tHZXVDZVc1UE1QTVVaQXp5UkZ6ZDVsQ3VOQU05VXQ5TGM?oc=5,2344,0,其他,0.05,1
+gnews:d22727269fb3d0e9,2026-12-03T13:53+08:00,討論牆| 鉅亨速報- Factset 最新調查：英業達(2356-TW)EPS預估上修至3.57元，預估目標價為65元 - LINE TODAY,,LINE TODAY,https://news.google.com/rss/articles/CBMiZEFVX3lxTE9oUHA0S1JiYmdlQjZXOFhfZEhKZmNZNnh1RmtIS215bk1ObEZnNFF3NFZEZkNndUZ0NE1PeW9DSmlrb0pLS2VIaHlxZWltQjRWdEtqNWJpYUo5eGVvR2FrYWlTLUE?oc=5,2356,1,財報,0.4,1
+cnyes:6679185,2026-12-03T13:54+08:00,死貓跳？逾四成破底危機？先抓『年底作帳行情』精選黑馬股！,"聯準會《金融穩定報告》首度分析AI資料中心融資槓桿，統計AI基礎建設表外承諾逾3兆美元
+CoreWeave 5年期CDS利差升至1,400bps，隱含未來5年違約機率約68%至70%以上，市場憂AI循環融資風險",鉅亨網,https://news.cnyes.com/news/id/6679185,1815,-1,產業趨勢,0.25,1
+cnyes:6679185,2026-12-03T13:54+08:00,死貓跳？逾四成破底危機？先抓『年底作帳行情』精選黑馬股！,"聯準會《金融穩定報告》首度分析AI資料中心融資槓桿，統計AI基礎建設表外承諾逾3兆美元
+CoreWeave 5年期CDS利差升至1,400bps，隱含未來5年違約機率約68%至70%以上，市場憂AI循環融資風險",鉅亨網,https://news.cnyes.com/news/id/6679185,2301,-1,產業趨勢,0.3,1
+cnyes:6679185,2026-12-03T13:54+08:00,死貓跳？逾四成破底危機？先抓『年底作帳行情』精選黑馬股！,"聯準會《金融穩定報告》首度分析AI資料中心融資槓桿，統計AI基礎建設表外承諾逾3兆美元
+CoreWeave 5年期CDS利差升至1,400bps，隱含未來5年違約機率約68%至70%以上，市場憂AI循環融資風險",鉅亨網,https://news.cnyes.com/news/id/6679185,2308,-1,產業趨勢,0.3,1
+cnyes:6679185,2026-12-03T13:54+08:00,死貓跳？逾四成破底危機？先抓『年底作帳行情』精選黑馬股！,"聯準會《金融穩定報告》首度分析AI資料中心融資槓桿，統計AI基礎建設表外承諾逾3兆美元
+CoreWeave 5年期CDS利差升至1,400bps，隱含未來5年違約機率約68%至70%以上，市場憂AI循環融資風險",鉅亨網,https://news.cnyes.com/news/id/6679185,2330,-1,產業趨勢,0.3,1
+cnyes:6679185,2026-12-03T13:54+08:00,死貓跳？逾四成破底危機？先抓『年底作帳行情』精選黑馬股！,"聯準會《金融穩定報告》首度分析AI資料中心融資槓桿，統計AI基礎建設表外承諾逾3兆美元
+CoreWeave 5年期CDS利差升至1,400bps，隱含未來5年違約機率約68%至70%以上，市場憂AI循環融資風險",鉅亨網,https://news.cnyes.com/news/id/6679185,2449,-1,產業趨勢,0.25,1
+cnyes:6679185,2026-12-03T13:54+08:00,死貓跳？逾四成破底危機？先抓『年底作帳行情』精選黑馬股！,"聯準會《金融穩定報告》首度分析AI資料中心融資槓桿，統計AI基礎建設表外承諾逾3兆美元
+CoreWeave 5年期CDS利差升至1,400bps，隱含未來5年違約機率約68%至70%以上，市場憂AI循環融資風險",鉅亨網,https://news.cnyes.com/news/id/6679185,2455,-1,產業趨勢,0.15,1
+cnyes:6679185,2026-12-03T13:54+08:00,死貓跳？逾四成破底危機？先抓『年底作帳行情』精選黑馬股！,"聯準會《金融穩定報告》首度分析AI資料中心融資槓桿，統計AI基礎建設表外承諾逾3兆美元
+CoreWeave 5年期CDS利差升至1,400bps，隱含未來5年違約機率約68%至70%以上，市場憂AI循環融資風險",鉅亨網,https://news.cnyes.com/news/id/6679185,3008,-1,產業趨勢,0.1,1
+cnyes:6679185,2026-12-03T13:54+08:00,死貓跳？逾四成破底危機？先抓『年底作帳行情』精選黑馬股！,"聯準會《金融穩定報告》首度分析AI資料中心融資槓桿，統計AI基礎建設表外承諾逾3兆美元
+CoreWeave 5年期CDS利差升至1,400bps，隱含未來5年違約機率約68%至70%以上，市場憂AI循環融資風險",鉅亨網,https://news.cnyes.com/news/id/6679185,3081,-1,產業趨勢,0.15,1
+cnyes:6679185,2026-12-03T13:54+08:00,死貓跳？逾四成破底危機？先抓『年底作帳行情』精選黑馬股！,"聯準會《金融穩定報告》首度分析AI資料中心融資槓桿，統計AI基礎建設表外承諾逾3兆美元
+CoreWeave 5年期CDS利差升至1,400bps，隱含未來5年違約機率約68%至70%以上，市場憂AI循環融資風險",鉅亨網,https://news.cnyes.com/news/id/6679185,3105,-1,產業趨勢,0.15,1
+cnyes:6679185,2026-12-03T13:54+08:00,死貓跳？逾四成破底危機？先抓『年底作帳行情』精選黑馬股！,"聯準會《金融穩定報告》首度分析AI資料中心融資槓桿，統計AI基礎建設表外承諾逾3兆美元
+CoreWeave 5年期CDS利差升至1,400bps，隱含未來5年違約機率約68%至70%以上，市場憂AI循環融資風險",鉅亨網,https://news.cnyes.com/news/id/6679185,3711,-1,產業趨勢,0.25,1
+cnyes:6679185,2026-12-03T13:54+08:00,死貓跳？逾四成破底危機？先抓『年底作帳行情』精選黑馬股！,"聯準會《金融穩定報告》首度分析AI資料中心融資槓桿，統計AI基礎建設表外承諾逾3兆美元
+CoreWeave 5年期CDS利差升至1,400bps，隱含未來5年違約機率約68%至70%以上，市場憂AI循環融資風險",鉅亨網,https://news.cnyes.com/news/id/6679185,4991,-1,產業趨勢,0.15,1
+cnyes:6679185,2026-12-03T13:54+08:00,死貓跳？逾四成破底危機？先抓『年底作帳行情』精選黑馬股！,"聯準會《金融穩定報告》首度分析AI資料中心融資槓桿，統計AI基礎建設表外承諾逾3兆美元
+CoreWeave 5年期CDS利差升至1,400bps，隱含未來5年違約機率約68%至70%以上，市場憂AI循環融資風險",鉅亨網,https://news.cnyes.com/news/id/6679185,5347,-1,產業趨勢,0.2,1
+cnyes:6679185,2026-12-03T13:54+08:00,死貓跳？逾四成破底危機？先抓『年底作帳行情』精選黑馬股！,"聯準會《金融穩定報告》首度分析AI資料中心融資槓桿，統計AI基礎建設表外承諾逾3兆美元
+CoreWeave 5年期CDS利差升至1,400bps，隱含未來5年違約機率約68%至70%以上，市場憂AI循環融資風險",鉅亨網,https://news.cnyes.com/news/id/6679185,6196,-1,產業趨勢,0.25,1
+cnyes:6679185,2026-12-03T13:54+08:00,死貓跳？逾四成破底危機？先抓『年底作帳行情』精選黑馬股！,"聯準會《金融穩定報告》首度分析AI資料中心融資槓桿，統計AI基礎建設表外承諾逾3兆美元
+CoreWeave 5年期CDS利差升至1,400bps，隱含未來5年違約機率約68%至70%以上，市場憂AI循環融資風險",鉅亨網,https://news.cnyes.com/news/id/6679185,6213,-1,產業趨勢,0.3,1
+cnyes:6679185,2026-12-03T13:54+08:00,死貓跳？逾四成破底危機？先抓『年底作帳行情』精選黑馬股！,"聯準會《金融穩定報告》首度分析AI資料中心融資槓桿，統計AI基礎建設表外承諾逾3兆美元
+CoreWeave 5年期CDS利差升至1,400bps，隱含未來5年違約機率約68%至70%以上，市場憂AI循環融資風險",鉅亨網,https://news.cnyes.com/news/id/6679185,6239,-1,產業趨勢,0.2,1
+cnyes:6679185,2026-12-03T13:54+08:00,死貓跳？逾四成破底危機？先抓『年底作帳行情』精選黑馬股！,"聯準會《金融穩定報告》首度分析AI資料中心融資槓桿，統計AI基礎建設表外承諾逾3兆美元
+CoreWeave 5年期CDS利差升至1,400bps，隱含未來5年違約機率約68%至70%以上，市場憂AI循環融資風險",鉅亨網,https://news.cnyes.com/news/id/6679185,6274,-1,產業趨勢,0.3,1
+gnews:ea5c518d8448352e,2026-12-03T14:06+08:00,佳世達集結17家企業 AI醫療串聯院內外照護布局新商機 - 理財周刊,,理財周刊,https://news.google.com/rss/articles/CBMib0FVX3lxTE4yYk8wU3NzYXVZV3dPenpmUlNMbUNpU2x2NUQ4bFdvSERGNlpXdjg0eWkxd3VvTzVHM0cyQWZqX0FrSWpWVjdOYjBwak1CcFFpaVQycjJCbkl3cTkzNkdfNE02eFhrSnBBaVd6SnVYVQ?oc=5,2352,1,產業趨勢,0.3,1
+cnyes:6679219,2026-12-03T14:19+08:00,〈台股盤後〉LEO及AI概念股大發威並推升買氣 收盤站上4萬2000點大關,"台股今收42043.09點、漲791.08點或1.92%，站上4萬2000點；集中市場與OTC共105檔漲停。
+台積電收2315元、漲0.22%；台達電漲停，台光電、昇達科、敬鵬、華新科、信昌電、禾伸堂等強勢。
+PCB上游類股受高階玻纖布報價上漲題材帶動；分析師指成交值萎縮，市場信心未完全恢復。",鉅亨網,https://news.cnyes.com/news/id/6679219,1815,1,其他,0.2,1
+cnyes:6679219,2026-12-03T14:19+08:00,〈台股盤後〉LEO及AI概念股大發威並推升買氣 收盤站上4萬2000點大關,"台股今收42043.09點、漲791.08點或1.92%，站上4萬2000點；集中市場與OTC共105檔漲停。
+台積電收2315元、漲0.22%；台達電漲停，台光電、昇達科、敬鵬、華新科、信昌電、禾伸堂等強勢。
+PCB上游類股受高階玻纖布報價上漲題材帶動；分析師指成交值萎縮，市場信心未完全恢復。",鉅亨網,https://news.cnyes.com/news/id/6679219,2308,1,其他,0.2,1
+cnyes:6679219,2026-12-03T14:19+08:00,〈台股盤後〉LEO及AI概念股大發威並推升買氣 收盤站上4萬2000點大關,"台股今收42043.09點、漲791.08點或1.92%，站上4萬2000點；集中市場與OTC共105檔漲停。
+台積電收2315元、漲0.22%；台達電漲停，台光電、昇達科、敬鵬、華新科、信昌電、禾伸堂等強勢。
+PCB上游類股受高階玻纖布報價上漲題材帶動；分析師指成交值萎縮，市場信心未完全恢復。",鉅亨網,https://news.cnyes.com/news/id/6679219,2317,0,其他,0.05,1
+cnyes:6679219,2026-12-03T14:19+08:00,〈台股盤後〉LEO及AI概念股大發威並推升買氣 收盤站上4萬2000點大關,"台股今收42043.09點、漲791.08點或1.92%，站上4萬2000點；集中市場與OTC共105檔漲停。
+台積電收2315元、漲0.22%；台達電漲停，台光電、昇達科、敬鵬、華新科、信昌電、禾伸堂等強勢。
+PCB上游類股受高階玻纖布報價上漲題材帶動；分析師指成交值萎縮，市場信心未完全恢復。",鉅亨網,https://news.cnyes.com/news/id/6679219,2327,0,其他,0.1,1
+cnyes:6679219,2026-12-03T14:19+08:00,〈台股盤後〉LEO及AI概念股大發威並推升買氣 收盤站上4萬2000點大關,"台股今收42043.09點、漲791.08點或1.92%，站上4萬2000點；集中市場與OTC共105檔漲停。
+台積電收2315元、漲0.22%；台達電漲停，台光電、昇達科、敬鵬、華新科、信昌電、禾伸堂等強勢。
+PCB上游類股受高階玻纖布報價上漲題材帶動；分析師指成交值萎縮，市場信心未完全恢復。",鉅亨網,https://news.cnyes.com/news/id/6679219,2330,0,其他,0.1,1
+cnyes:6679219,2026-12-03T14:19+08:00,〈台股盤後〉LEO及AI概念股大發威並推升買氣 收盤站上4萬2000點大關,"台股今收42043.09點、漲791.08點或1.92%，站上4萬2000點；集中市場與OTC共105檔漲停。
+台積電收2315元、漲0.22%；台達電漲停，台光電、昇達科、敬鵬、華新科、信昌電、禾伸堂等強勢。
+PCB上游類股受高階玻纖布報價上漲題材帶動；分析師指成交值萎縮，市場信心未完全恢復。",鉅亨網,https://news.cnyes.com/news/id/6679219,2355,1,其他,0.15,1
+cnyes:6679219,2026-12-03T14:19+08:00,〈台股盤後〉LEO及AI概念股大發威並推升買氣 收盤站上4萬2000點大關,"台股今收42043.09點、漲791.08點或1.92%，站上4萬2000點；集中市場與OTC共105檔漲停。
+台積電收2315元、漲0.22%；台達電漲停，台光電、昇達科、敬鵬、華新科、信昌電、禾伸堂等強勢。
+PCB上游類股受高階玻纖布報價上漲題材帶動；分析師指成交值萎縮，市場信心未完全恢復。",鉅亨網,https://news.cnyes.com/news/id/6679219,2383,1,其他,0.15,1
+cnyes:6679219,2026-12-03T14:19+08:00,〈台股盤後〉LEO及AI概念股大發威並推升買氣 收盤站上4萬2000點大關,"台股今收42043.09點、漲791.08點或1.92%，站上4萬2000點；集中市場與OTC共105檔漲停。
+台積電收2315元、漲0.22%；台達電漲停，台光電、昇達科、敬鵬、華新科、信昌電、禾伸堂等強勢。
+PCB上游類股受高階玻纖布報價上漲題材帶動；分析師指成交值萎縮，市場信心未完全恢復。",鉅亨網,https://news.cnyes.com/news/id/6679219,2492,1,其他,0.15,1
+cnyes:6679219,2026-12-03T14:19+08:00,〈台股盤後〉LEO及AI概念股大發威並推升買氣 收盤站上4萬2000點大關,"台股今收42043.09點、漲791.08點或1.92%，站上4萬2000點；集中市場與OTC共105檔漲停。
+台積電收2315元、漲0.22%；台達電漲停，台光電、昇達科、敬鵬、華新科、信昌電、禾伸堂等強勢。
+PCB上游類股受高階玻纖布報價上漲題材帶動；分析師指成交值萎縮，市場信心未完全恢復。",鉅亨網,https://news.cnyes.com/news/id/6679219,3008,0,其他,0.05,1
+cnyes:6679219,2026-12-03T14:19+08:00,〈台股盤後〉LEO及AI概念股大發威並推升買氣 收盤站上4萬2000點大關,"台股今收42043.09點、漲791.08點或1.92%，站上4萬2000點；集中市場與OTC共105檔漲停。
+台積電收2315元、漲0.22%；台達電漲停，台光電、昇達科、敬鵬、華新科、信昌電、禾伸堂等強勢。
+PCB上游類股受高階玻纖布報價上漲題材帶動；分析師指成交值萎縮，市場信心未完全恢復。",鉅亨網,https://news.cnyes.com/news/id/6679219,3026,1,其他,0.15,1
+cnyes:6679219,2026-12-03T14:19+08:00,〈台股盤後〉LEO及AI概念股大發威並推升買氣 收盤站上4萬2000點大關,"台股今收42043.09點、漲791.08點或1.92%，站上4萬2000點；集中市場與OTC共105檔漲停。
+台積電收2315元、漲0.22%；台達電漲停，台光電、昇達科、敬鵬、華新科、信昌電、禾伸堂等強勢。
+PCB上游類股受高階玻纖布報價上漲題材帶動；分析師指成交值萎縮，市場信心未完全恢復。",鉅亨網,https://news.cnyes.com/news/id/6679219,3037,0,其他,0.1,1
+cnyes:6679219,2026-12-03T14:19+08:00,〈台股盤後〉LEO及AI概念股大發威並推升買氣 收盤站上4萬2000點大關,"台股今收42043.09點、漲791.08點或1.92%，站上4萬2000點；集中市場與OTC共105檔漲停。
+台積電收2315元、漲0.22%；台達電漲停，台光電、昇達科、敬鵬、華新科、信昌電、禾伸堂等強勢。
+PCB上游類股受高階玻纖布報價上漲題材帶動；分析師指成交值萎縮，市場信心未完全恢復。",鉅亨網,https://news.cnyes.com/news/id/6679219,3189,0,其他,0.1,1
+cnyes:6679219,2026-12-03T14:19+08:00,〈台股盤後〉LEO及AI概念股大發威並推升買氣 收盤站上4萬2000點大關,"台股今收42043.09點、漲791.08點或1.92%，站上4萬2000點；集中市場與OTC共105檔漲停。
+台積電收2315元、漲0.22%；台達電漲停，台光電、昇達科、敬鵬、華新科、信昌電、禾伸堂等強勢。
+PCB上游類股受高階玻纖布報價上漲題材帶動；分析師指成交值萎縮，市場信心未完全恢復。",鉅亨網,https://news.cnyes.com/news/id/6679219,3491,1,其他,0.15,1
+cnyes:6679219,2026-12-03T14:19+08:00,〈台股盤後〉LEO及AI概念股大發威並推升買氣 收盤站上4萬2000點大關,"台股今收42043.09點、漲791.08點或1.92%，站上4萬2000點；集中市場與OTC共105檔漲停。
+台積電收2315元、漲0.22%；台達電漲停，台光電、昇達科、敬鵬、華新科、信昌電、禾伸堂等強勢。
+PCB上游類股受高階玻纖布報價上漲題材帶動；分析師指成交值萎縮，市場信心未完全恢復。",鉅亨網,https://news.cnyes.com/news/id/6679219,6173,1,其他,0.15,1
+cnyes:6679219,2026-12-03T14:19+08:00,〈台股盤後〉LEO及AI概念股大發威並推升買氣 收盤站上4萬2000點大關,"台股今收42043.09點、漲791.08點或1.92%，站上4萬2000點；集中市場與OTC共105檔漲停。
+台積電收2315元、漲0.22%；台達電漲停，台光電、昇達科、敬鵬、華新科、信昌電、禾伸堂等強勢。
+PCB上游類股受高階玻纖布報價上漲題材帶動；分析師指成交值萎縮，市場信心未完全恢復。",鉅亨網,https://news.cnyes.com/news/id/6679219,6274,1,其他,0.15,1
+cnyes:6679219,2026-12-03T14:19+08:00,〈台股盤後〉LEO及AI概念股大發威並推升買氣 收盤站上4萬2000點大關,"台股今收42043.09點、漲791.08點或1.92%，站上4萬2000點；集中市場與OTC共105檔漲停。
+台積電收2315元、漲0.22%；台達電漲停，台光電、昇達科、敬鵬、華新科、信昌電、禾伸堂等強勢。
+PCB上游類股受高階玻纖布報價上漲題材帶動；分析師指成交值萎縮，市場信心未完全恢復。",鉅亨網,https://news.cnyes.com/news/id/6679219,8046,0,其他,0.1,1
+gnews:c260ad98617f0aa3,2026-12-03T14:19+08:00,太空資料中心爆發誰是華通第二：啟碁| 雜誌 - UDN,,UDN,https://news.google.com/rss/articles/CBMiUEFVX3lxTE54bktlaFBLTzZqbEZOTVNoZGtfWXY5Qnc2Qk04MFVHYWphcmI3YnlFV3Z4UUxwWGNzZkkybmlfMXpWUGJiSlI1UU1xdW5OZjZF?oc=5,6285,1,產業趨勢,0.4,1
+gnews:b7108ea759466d93,2026-12-03T14:33+08:00,NAND Flash漲價助攻，旺宏EPS挑戰40元，合理價上看175元 - 理財周刊,,理財周刊,https://news.google.com/rss/articles/CBMib0FVX3lxTE1UZ2VlcXJLODdNRUlWam0ycXVSNGEyRzl0NlNEdThrTXE4ZVZMMGZRVXdOOGhCQWVMakp5NV9PYWNqUDczUVVJUTJUSXdCUGNlMWFpZEhqTndrNV9ZVWx1ZUt2dERtZmNHNmVMMzRKRQ?oc=5,2337,1,產業趨勢,0.6,1
+cnyes:6679231,2026-12-03T14:35+08:00,〈醫療科技展〉遠傳攜亞東醫院、耀聖資訊實現分級醫療與社區共照 續評估醫療領域投資,"遠傳攜亞東醫院、耀聖資訊發表合作，透過FET Cloud HIS串聯醫院與逾3,000家診所，推動分級醫療與社區共照。
+亞東全齡健康預防保健平台的AI提醒將串接診所，涵蓋15項公費疫苗、7項國家級篩檢及46項國際指引。
+遠傳今年投資耀聖30%、德煌20%，並評估其他醫療投資，強化雲端醫療生態系。",鉅亨網,https://news.cnyes.com/news/id/6679231,4904,1,其他,0.2,1
+cnyes:6674122,2026-12-03T14:50+08:00,華碩攜手北榮打造臨床代理式AI平台 智慧醫療落地逾百家院所、進軍東南亞,"華碩與北榮深化合作，推出臨床代理式 AI 平台，協助醫院自主建立與管理 AI 代理
+北榮逾200位醫護使用臨床智慧助理，單月產出逾11000則病歷摘要，文書時間省40%至80%
+華碩智慧醫療已落地逾百院所，xHIS、EndoAim及新醫材同步擴展至台灣與泰國、越南",鉅亨網,https://news.cnyes.com/news/id/6674122,2357,1,產業趨勢,0.4,1
+cnyes:6679243,2026-12-03T15:00+08:00,合勤控旗下兆勤搶攻AI網路升級潮 推CX3800系列10G聚合交換器,"網通廠合勤控(3704-TW)旗下商用網路品牌兆勤科技今(3)日於新竹宣布推出全新 CX3800 系列 10G Multi-Gig Layer 3 聚合交換器。該系列產品主打高密度 10G 連接埠與最高 100G 上行鏈路，鎖定中小企業、大型企業分支據點及託管服務供應商，協助客戶因應 AI 時代的頻寬擴充與多據點管理需求。
+
+隨著企業加速導入 WiFi 7 無線基地台、AI 智慧監控及高解析度影音系統，既有網路頻寬與供電已逐漸不敷使用。兆勤科技表示，新款交換器結合高功率供電、專業影音網路功能及雲端管理，能有效減輕資訊團隊在多播設定與日常維運上的負擔，搶攻企業網路基礎設施升級商機。
+
+在硬體效能與產品線規劃上，CX3800 系列最高配備 24 個 10G Multi-Gig 連接埠、4 個 25G 上行埠及 2 個 100G 上行埠，可在單一網路架構中整合語音、影像與數據服務。全系列共推出三",鉅亨網,https://news.cnyes.com/news/id/6679243,3704,1,其他,0.4,1
+gnews:32d63b9c506907ec,2026-12-03T15:04+08:00,《半導體》旺宏12月4日受邀參加投資法人說明會 - 富聯網,,富聯網,https://news.google.com/rss/articles/CBMiiAFBVV95cUxPam12ZWljdGVfa3Y0OThCNVNoZk9CWEFrUEdlMGpLMGZSbENzaGgtMEdLQnJmZTNkaWRqYXVUYlRqOVh1THZ6V1pkcmVlM3lmZ2tLbVJnWnp4TlU4Y25BcmNwa0ZBMko3WlBJSVFzVnFrR2dnQ1NnR1YyTmJRSHF3TnJsbkFxcjFH?oc=5,2337,0,其他,0.15,1
+gnews:867ad125802ff59b,2026-12-03T15:06+08:00,2408 南亞科 - 南亞科(2408)公告11月營收，單月營收達473.28億 ... - 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rc3d2bUN1NlFJR1ZxeWhLcEtFcUVieHM4VkJfVkNLZkRpTU11YnB4b2pVcHRQRV9fcWZvRnNWaVllNjJFaGZLaF9YMi1weU1uN2VuOXJkMk4?oc=5,2408,2,營收,0.6,1
+gnews:debc7eba99bb007e,2026-12-03T15:12+08:00,《半導體》偉詮電明起買回庫藏股100萬股 區間價36~66元 - 富聯網,,富聯網,https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaXpjRjI5aUpKd0tGWUNlNXpUVTRVamJCWmNkZC1nZngzR2RyOVRoRHowemFwWVB3YjYxQ3JMM2RYMUNiSzJmMHdRRnVXdVFVZENUN2Vnc1VkVjR4Rm1hdHFnQzV1TUdrZGh3MnNmZEpsOE5YSUdzY0Fza1pXaVBCZ2lJcjhZam9L?oc=5,2436,1,籌碼股權,0.5,1
+gnews:d7d012f55b7b3c1c,2026-12-03T15:17+08:00,佳世達旗下丁丁藥局銀彈充足 明年將伺機重啟併購 - 自由財經,,自由財經,https://news.google.com/rss/articles/CBMiX0FVX3lxTFBYYjJwdHktenBlcEkyY0RwZE9tVnpTckM0WnpYYmM5MVJndjlWOHRmOGt1dklUWmlkQXpCMDZ5U3FKVGdMRzJwWVBERllzOVNjOGE2NXFaQ2dvamZhOGhJ0gFkQVVfeXFMTmVfdkNFR0ZUT19sa1drdklMck90ZUxWQ2RuaWV6T19vZ2VDRjZEcHFfZUt0LVV2eXRvM0N2UXlueU1OTUVsd2Z0cnV3SE5sRTQyNEdNMDNUYlFXUkhRc0JnVzVhNQ?oc=5,2352,1,法說展望,0.45,1
+gnews:d3d0a9faadf47840,2026-12-03T15:24+08:00,南亞科營收／11月473億元、年增365% 連13個月創新高 - 經濟日報,,經濟日報,https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ETFo2SXBTX1l6Z25mMWttWlg1LUVkN0tKRW94TFRveGZmYTU1VlVCNEZmVUhxYW5IdEhKNGVsRTVoeTBkcmREbFB1ckc5b05PTUlSN2V4ZWRLQdIBX0FVX3lxTE1VRjYtYWppUE5IVDh2Nm5nV1QzZVlyUjZQb1dveGNkWE94VFhYblcxVmZla2VURXIwVTlLa0htNTU0ckJhVEFqUzJLREtDX3UtVElvbTJqZ2hWYlloNUo0?oc=5,2408,2,營收,0.65,1
+gnews:a467e75ed80448d1,2026-12-03T15:31+08:00,南亞科營收／11月473億元 月增1.83%、年增365% - UDN,,UDN,https://news.google.com/rss/articles/CBMiUEFVX3lxTE1mbEFwWWl4UTduaFVIZUNJSkRlb2ZZc19HNFF4a3htM0R2MEg5aDF6QTJvQlRjZ3RteGpDVzB5X1I5U1g1RWtqdHFYa29rYU930gFWQVVfeXFMTWtZcnRJdE11N0M0OVVuYl95X3BIa0tZTXkyOGNGZjBCcDRzenpOeFpETUdEcDlSTjAwcXRTa1FIX3VXWkNXTEhNa1NLU1JuLTlxd3JzU1E?oc=5,2408,2,營收,0.65,1
+cnyes:6679266,2026-12-03T15:33+08:00,台股強彈軋空手！怕追高？12月行情鎖定「低基期補漲股」,"台股終場大漲791.08點至42043.09點，櫃買指數漲4.5%，但上市櫃成交量均低於月均量。
+盤面由落後補漲帶動，台達電、被動元件、電源及PCB族群強勢，尖點漲停。
+後續留意黃仁勳參與美國參議院聽證會、美元指數居高不下，以及量能不足下反彈延續力道。",鉅亨網,https://news.cnyes.com/news/id/6679266,2308,1,其他,0.3,1
+cnyes:6679266,2026-12-03T15:33+08:00,台股強彈軋空手！怕追高？12月行情鎖定「低基期補漲股」,"台股終場大漲791.08點至42043.09點，櫃買指數漲4.5%，但上市櫃成交量均低於月均量。
+盤面由落後補漲帶動，台達電、被動元件、電源及PCB族群強勢，尖點漲停。
+後續留意黃仁勳參與美國參議院聽證會、美元指數居高不下，以及量能不足下反彈延續力道。",鉅亨網,https://news.cnyes.com/news/id/6679266,2330,0,其他,0.1,1
+cnyes:6679266,2026-12-03T15:33+08:00,台股強彈軋空手！怕追高？12月行情鎖定「低基期補漲股」,"台股終場大漲791.08點至42043.09點，櫃買指數漲4.5%，但上市櫃成交量均低於月均量。
+盤面由落後補漲帶動，台達電、被動元件、電源及PCB族群強勢，尖點漲停。
+後續留意黃仁勳參與美國參議院聽證會、美元指數居高不下，以及量能不足下反彈延續力道。",鉅亨網,https://news.cnyes.com/news/id/6679266,8021,1,其他,0.3,1
+gnews:6212bf169dadff51,2026-12-03T15:35+08:00,董事會：偉詮電(2436)決議115/12/4-116/2/3買回庫藏股1000張，每股36～66元 - 富聯網,,富聯網,https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVEFVQWJ1M3lEQWdwUVJjUGRyVURXWHJsbEtMc01XSldPd0dOVzBZQmxHa0Z2V0hfX2p4ZDgxODRSanR0YnFoY2VTV2NndDNYNTV4NnQ1YTZSdXZyY0JSUHRnNzhLOUNYODlReC16d1VUVjdiRHM0ckZtNktKdXk1NWpnaVZ6cUl5?oc=5,2436,1,籌碼股權,0.5,1
+cnyes:6679248,2026-12-03T15:50+08:00,現貨價三週挫20%！記憶體行情告別普漲　模組廠低價庫存見底迎分化,"記憶體現貨價鬆動，TrendForce估NAND現貨3週跌逾2成，Q4漲幅下修至8%-13%，明年Q1恐持平或小跌
+台股上週三重挫1926點，南亞科、華邦電、旺宏、威剛、創見跌停；記憶體股獲利差距擴大
+南亞科Q3毛利率86%、EPS 25.4元創高；創見、威剛毛利率下滑，十銓因B2B占比拉高逆勢改善",鉅亨網,https://news.cnyes.com/news/id/6679248,2337,-2,產業趨勢,0.7,1
+cnyes:6679248,2026-12-03T15:50+08:00,現貨價三週挫20%！記憶體行情告別普漲　模組廠低價庫存見底迎分化,"記憶體現貨價鬆動，TrendForce估NAND現貨3週跌逾2成，Q4漲幅下修至8%-13%，明年Q1恐持平或小跌
+台股上週三重挫1926點，南亞科、華邦電、旺宏、威剛、創見跌停；記憶體股獲利差距擴大
+南亞科Q3毛利率86%、EPS 25.4元創高；創見、威剛毛利率下滑，十銓因B2B占比拉高逆勢改善",鉅亨網,https://news.cnyes.com/news/id/6679248,2344,-2,產業趨勢,0.75,1
+cnyes:6679248,2026-12-03T15:50+08:00,現貨價三週挫20%！記憶體行情告別普漲　模組廠低價庫存見底迎分化,"記憶體現貨價鬆動，TrendForce估NAND現貨3週跌逾2成，Q4漲幅下修至8%-13%，明年Q1恐持平或小跌
+台股上週三重挫1926點，南亞科、華邦電、旺宏、威剛、創見跌停；記憶體股獲利差距擴大
+南亞科Q3毛利率86%、EPS 25.4元創高；創見、威剛毛利率下滑，十銓因B2B占比拉高逆勢改善",鉅亨網,https://news.cnyes.com/news/id/6679248,2408,-2,產業趨勢,0.8,1
+cnyes:6679248,2026-12-03T15:50+08:00,現貨價三週挫20%！記憶體行情告別普漲　模組廠低價庫存見底迎分化,"記憶體現貨價鬆動，TrendForce估NAND現貨3週跌逾2成，Q4漲幅下修至8%-13%，明年Q1恐持平或小跌
+台股上週三重挫1926點，南亞科、華邦電、旺宏、威剛、創見跌停；記憶體股獲利差距擴大
+南亞科Q3毛利率86%、EPS 25.4元創高；創見、威剛毛利率下滑，十銓因B2B占比拉高逆勢改善",鉅亨網,https://news.cnyes.com/news/id/6679248,2451,-2,產業趨勢,0.7,1
+cnyes:6679248,2026-12-03T15:50+08:00,現貨價三週挫20%！記憶體行情告別普漲　模組廠低價庫存見底迎分化,"記憶體現貨價鬆動，TrendForce估NAND現貨3週跌逾2成，Q4漲幅下修至8%-13%，明年Q1恐持平或小跌
+台股上週三重挫1926點，南亞科、華邦電、旺宏、威剛、創見跌停；記憶體股獲利差距擴大
+南亞科Q3毛利率86%、EPS 25.4元創高；創見、威剛毛利率下滑，十銓因B2B占比拉高逆勢改善",鉅亨網,https://news.cnyes.com/news/id/6679248,3260,-2,產業趨勢,0.75,1
+gnews:91e6718084ebfb30,2026-12-03T15:57+08:00,營收：新復興(4909)11月營收2886萬元，月增率64.09%，年增率43.80% - 富聯網,,富聯網,https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRE8zajJiMVd2dmlBRUVDRzBKdXZRYURPcmMtNkRSSjZoRVJxNzBWMFFHVkVpSUtPUkNRT3RaaktVeVBkRFpIUEZodTlsT0Mya3hRQW91T1VmYURDTDFXa0ZkX3VZNXFwUnRTa2FuU2tFczN6NFBTMElDQnFxTWkyejBQMlJicTlH?oc=5,4909,1,營收,0.4,1
+gnews:f1f1e99b6dfbc449,2026-12-03T16:01+08:00,佳世達醫療營收瞄準500億元！董座陳其宏嗅藥局整併商機 喊話挺進全台前兩大 - Yahoo股市,,Yahoo股市,https://news.google.com/rss/articles/CBMi7ANBVV95cUxNM0VRT2w3ckIzdXF4Q3Z6dUdiWDZ6Q1BCazVWa3lRMzNGTDFHTHZWLU5oZWhJU1NGZl9TVWRNeVRkQlN5S1ZTVlZ2SkpyS1FaU1JNVWVUOXJfcDU0Q1ZFdlY1SDdNWnRRQk10aVl3R2pPaTUxTndnQ01MVHl4dTlYU0wzSHN5ZUFDY1c1UVJQZnFJQmFDU200cEJLSDFVUUhDNjhlM2JUUHZOX3N5eGZPdmxBNjI2R3F4b0dGWTk3N1RXR0VIcS1HQ0dGSFlZaWZMR0pkT3NLZGU2ZTJLMHcxVnpVNlBtR2dTaUx2dHU3OFZnZV9oYm5LNnluWDRMcVZJcEVJdFhwMGhWVnlFc0g4a0tpdE5mcU1kWV9UY1JGR3kzQnVmTFVXTm9UYW1Hc1BTSmh4ZUNRdV84NVRENnJjV0xBUF9WY084Zjh1R0pNbmxTVkVpbVB6aHE5U3VqS21GdVpINkJQT0taaERzSENSM1RYNVZ6QVQxenFoWmpUMF9XQkhsZlNzOVhWbnFyRjdXUFFsZXA1cXpITnE5MTNQTXZaYlJKTjUxVGVXZEF6d0xJcWFKd2ZlcUg3OV9tRkpPRlRiYWtIR2RqbHZVZnllOUJxZHllX1JjSXp6VFRuVTZ4YUw3dDRNNEpMOC0?oc=5,2352,1,法說展望,0.55,1
+cnyes:6679295,2026-12-03T16:07+08:00,AI需求驅動  CCL廠騰輝11月營收12.89億元登頂年增2.6倍,"騰輝電子-KY 11月營收12.89億元，月增9.96%、年增2.6倍；1-11月營收78.14億元，年增1.02倍。
+泰國大城府新廠正式啟用，並推進泰國後續產能與中國昆山15億元擴產，強化全球布局。
+受AI伺服器、高速運算需求帶動，高速材料與不流膠黏合片創單月新高，M6放量、M7-M9推進認證。",鉅亨網,https://news.cnyes.com/news/id/6679295,6672,2,營收,0.75,1
+gnews:37ef9ba062c7e5a1,2026-12-03T16:12+08:00,佳世達搶攻毛小孩商機 首家中獸醫診所拚明年1月開業 - 自由時報,,自由時報,https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EV2xzNkdmc2VaMW4tSUN1TVJYQUJJRGtfbDdWUWs2SmlYTHE3dDNaeUVDRzJLcDdEN05VUjg5STc2QzI4d3QzWTgwTkF4OFhXZGdRREVUZlE?oc=5,2352,1,其他,0.2,1
+gnews:4158ffbebf23539d,2026-12-03T16:22+08:00,南亞科11月營收狂飆365%！ 連13個月創新高 - Yahoo股市,,Yahoo股市,https://news.google.com/rss/articles/CBMijgJBVV95cUxOYmw5WlN6QkY3SGNJRmVjRjFqVW9IdlpTTjczTWh2NDdkZUhITXYxSmdIQ29Mbi15WHBocklUenc4SGd0OWVVdWF1b0RrdXFjYnByYW1kaGdCMi15LXhVVWJ5dHdCNzlQYjVRUUZMUlhIUHR4QXJWY0pCdERaZDhoR2MzZlVVSUl1NlNnM1p4S292UFk1X1ZZLTk2N0I1QnNMelExVEhkQUo2T1ZDQTdnNHJEY3QxU1hhTVNxTkZGWDd0YXY0YWplYXFnUmJtR3JCNVJrVjJ6dUJ2UXRYUGU1YmNWZ25SOFNZVzA2VWl3NjJvYUg1ZTRoTDJPbjBCZzBTbjNhWE1pemVmREd0NVE?oc=5,2408,2,營收,0.7,1
+gnews:d22789ae88e01dd0,2026-12-03T16:22+08:00,南亞科：承租屏東科學園區用地 布局3D晶圓封測與DRAM - 自由時報,,自由時報,https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YeWJCMzVHeEZEUTlScFIwOUoxTVI5SmVZUy1VQ0pFa0lZNmM0U3NValY2a3ZyVVVGMVNhaEE4XzFySzRnUGtWazhEM1BqcVB4aVJlNVFSNlQ?oc=5,2408,1,產能擴產,0.5,1
+gnews:271169dd3f7d9335,2026-12-03T16:28+08:00,南亞科技屏東3D晶圓封測廠動土 - 經濟日報,,經濟日報,https://news.google.com/rss/articles/CBMiWkFVX3lxTE03UHRUREJTeWFwTDRocXlBWElmTUVzaFFsTzNPYi05bGQ4akFRQUF3RmRDSFhXMkFET29yQXFaT0plLWdjdExWMnBrNXNsazZDZTJKRmdtVWlQUdIBX0FVX3lxTE5xaUt2QjgzS3g0alJrUG84TjlhSDl2eVI1QjdacXA3N2JlNG9VLWRzSkdSc3JvUDFNUHdEV0NQVkRTWGwwUElvbTB6YjZnb2lVTExyMjJDZjJtX3NsTGUw?oc=5,2408,1,產能擴產,0.5,1
+gnews:2ad089066a04b577,2026-12-03T16:35+08:00,南亞科屏東3D晶圓封測廠動土！2028年底投產 11月營收連13月創高 - Yahoo股市,,Yahoo股市,https://news.google.com/rss/articles/CBMi_wJBVV95cUxQTG5mMnp2RWJFNHU5RTF2S2QtYmh2ampaamt4ajdkdF80QUV5dmJGR2NzWS1fbEQzQjN6SHA1RW53RTVMdE8ycDFzb2J2ZHNMQTY0azlCWUlvWVJoTWpqN1d1dU1xdVkwcENSc3pRVlp6V3dvVFJoalo4NjVFYkY3ZHFENXIxY2ZOMG90cHlJaTAtX0FHWEs5OGJlcmpWaERWTWJ3cE1wRjdXaFpQbmpUaEFyVXV6X0hDZ2VwbjVJSG00dHV3TTRLLUNYTzNmcklpRDd3UjIzeHBQNldqZVViOFV2elF0NzJmWGFQZ241U1NXaXI1eUFmdlJpUlpEWVpSVjYyNGRLbFRvYVZRRDVxRlhxLTFZTnJ1UEpYU3Q0VDVKY0ZhWEN3Y2JrNUhJSUNMNEJkR2JfQXI0bVVwT3lJSVNia3BJVEI2RzhkUXlQbHZ1Nm9QZE1NQkhWYkZtT3lXT2xqWjJSNjdzMHlmZEVwam5vcS1rN2pzaWFjUGdoTQ?oc=5,2408,1,產能擴產,0.55,1
+gnews:3afe022284c59d48,2026-12-03T16:35+08:00,南亞科屏東3D晶圓封測廠動土！2028年底投產 11月營收連13月創高 - 知新聞,,知新聞,https://news.google.com/rss/articles/CBMib0FVX3lxTE1QMzVWUWNLMTBPblBlem9vT3cxZGExeGduY2ZnTUdQSldkSzJDVV9ieElXeHYzcEphd2MxRmdtNE1WRTVqV01ZRUtfaHhpaTVZOS1rUVl1YVdQeHRwRTRmY2ZNcUQ1TmZscElDNGd4UQ?oc=5,2408,1,產能擴產,0.55,1
+gnews:2c8e827c68444727,2026-12-03T16:38+08:00,仁寶參展醫療科技展秀智慧醫療營運協同解決方案- 新聞 - MoneyDJ,,MoneyDJ,https://news.google.com/rss/articles/CBMikgFBVV95cUxQeHpfaVJQOElsQllPSmF4THNCcHc2Wnp2TDA1QS16X2pxc0UzcG8yWjN4RGlaNmZ0YU5VbEtUTjlYN25EdHZXeEZ3STNUTVpVYTdzN09MZXA1ak9HQml2RnFLbnRheEI1NGthNnpRZmc0S3FKa1lVQ1h2TEdVX095Nkt0UjNQYW9CYjdoMV9mVHRhdw?oc=5,2324,0,其他,0.2,1
+gnews:b8888155ef90df41,2026-12-03T16:42+08:00,記憶體又強勢反彈！「這檔」11月營收年增411%、大漲逾8% 愛普也跟進噴發、華邦電漲半根 - Yahoo股市,,Yahoo股市,https://news.google.com/rss/articles/CBMilANBVV95cUxOVW5GQ2pFT3RfWUVROG9uUmREa3JmUzM1ZFdpZl9pYWhNZ2E2T25FalNCaU1qV2RnaHoyRlVLbmFHUUFXd0JEVGpIUzRxUktBYWFuektFUTdXcGdLc25KWk1iUmNTVV9RazBPa3JvRUxWUGItRGlhY20tMnlSelVfUV9EVUJDRlYwUjdFUGt5UHFzd1lJTk12U1M2QUlrUmlXeGl3RnhUQm5SS3hjM3AwN043dXZhQmdMTmRKdUxQS051clhRTDRYcC1wekE5a1FxcjVhR3lLNnFleEhyWVJYV0dGdWhqbGFMTmRycWtwMmxhZGxfVmJaR0xvMlY3N3hTWEpQNkpJWnJpWERkY3RTZ0RLNXRYWTc5QlBKMGtWcGdRcHpTQl9JTEFsUnlDLUx4TkFZLUM0Z3pocnUtMjlWZjFHLWlaX3V6VWJqWk4yZjhBZmcyVm1KMzdBa01Wd080MllRS0EzMmJxN3lOeVk0UkU5SlpZems0cnRiVlAwWkhEQm1aYVdfbkJCLVU1ZWM2OHB4dQ?oc=5,2344,1,產業趨勢,0.4,1
+gnews:365956bf821f494f,2026-12-03T16:43+08:00,仁寶 PolyMedX 於醫療展展示智慧醫療四大應用 - UDN,,UDN,https://news.google.com/rss/articles/CBMiUEFVX3lxTE9LbWlsRlV4TWdXQmxTOVJWaUVqeEZHb3RXZjgtbzRNa28zczVIS2czQklIYWJ3cExoZGRtYjdseXRrV2U4NHl4VGVXLTA0MURF0gFWQVVfeXFMTTh5VmZYSkkzdEhveWVSb0E2bGdhZGQ1ZHBtYXh3cmhDc1NNRkl0NUxuR0owMTJtYmtsRF8td3FvU0Z1RjV2dG1Mb0JPdHNXdmJUUVIzMVE?oc=5,2324,0,其他,0.2,1
+cnyes:6679333,2026-12-03T16:47+08:00,〈醫療科技展〉佳世達醫療事業明年估雙位數成長 藥局將透過併購增百家門市,"佳世達醫療事業年增至少雙位數，目標營收由300億元擴大至500億、1000億元。
+藥局業務以全台前二大為目標，明年擬併購新增100至200家門市，朝千家規模布局。
+丁丁藥局現有117家店、無負債，已與7至8家業者洽談；醫療產業估明年下半年落底回溫。",鉅亨網,https://news.cnyes.com/news/id/6679333,2352,1,法說展望,0.6,1
+cnyes:6679335,2026-12-03T16:47+08:00,遠傳5G SA服務從特定場域切入採單次申請預約 總經理井琪形容為「VIP體驗」,"遠傳(4904-TW)近日啟動5G SA服務，首波於12月在特定場域推出，並採單次申請預約方式，原價1日129元，與中華電信(2412-TW)及台灣大(3045-TW)提供5G月租資費1,399元客戶免費使用的方式不同。對此，總經理井琪今(3)日說，5G SA提供的是premium「VIP體驗」。 
+
+遠傳5G SA服務12月起在台北大巨蛋、台北小巨蛋及高雄世運主場館開放申請，明年初將擴展至台中洲際棒球場與天母棒球場。服務採單次申請預約方式，原價一日129元。 
+
+井琪表示，5G SA是網路架構的升級，不必依賴4G核心網路，且5G SA可透過網路切片技術，依照服務、客群或地點提供網路資源優先配置，因此遠傳首先於特定場館推出。 
+
+井琪進一步指出，目前國內5G用戶滲透率約5成，日常生活中未必會感受到網路壅塞的問題，但在演唱會、跨年活動等人潮集中的場域較容易出現流量尖峰，因此於特定場域推出5G",鉅亨網,https://news.cnyes.com/news/id/6679335,2412,0,產業趨勢,0.1,1
+cnyes:6679335,2026-12-03T16:47+08:00,遠傳5G SA服務從特定場域切入採單次申請預約 總經理井琪形容為「VIP體驗」,"遠傳(4904-TW)近日啟動5G SA服務，首波於12月在特定場域推出，並採單次申請預約方式，原價1日129元，與中華電信(2412-TW)及台灣大(3045-TW)提供5G月租資費1,399元客戶免費使用的方式不同。對此，總經理井琪今(3)日說，5G SA提供的是premium「VIP體驗」。 
+
+遠傳5G SA服務12月起在台北大巨蛋、台北小巨蛋及高雄世運主場館開放申請，明年初將擴展至台中洲際棒球場與天母棒球場。服務採單次申請預約方式，原價一日129元。 
+
+井琪表示，5G SA是網路架構的升級，不必依賴4G核心網路，且5G SA可透過網路切片技術，依照服務、客群或地點提供網路資源優先配置，因此遠傳首先於特定場館推出。 
+
+井琪進一步指出，目前國內5G用戶滲透率約5成，日常生活中未必會感受到網路壅塞的問題，但在演唱會、跨年活動等人潮集中的場域較容易出現流量尖峰，因此於特定場域推出5G",鉅亨網,https://news.cnyes.com/news/id/6679335,3045,0,產業趨勢,0.1,1
+cnyes:6679335,2026-12-03T16:47+08:00,遠傳5G SA服務從特定場域切入採單次申請預約 總經理井琪形容為「VIP體驗」,"遠傳(4904-TW)近日啟動5G SA服務，首波於12月在特定場域推出，並採單次申請預約方式，原價1日129元，與中華電信(2412-TW)及台灣大(3045-TW)提供5G月租資費1,399元客戶免費使用的方式不同。對此，總經理井琪今(3)日說，5G SA提供的是premium「VIP體驗」。 
+
+遠傳5G SA服務12月起在台北大巨蛋、台北小巨蛋及高雄世運主場館開放申請，明年初將擴展至台中洲際棒球場與天母棒球場。服務採單次申請預約方式，原價一日129元。 
+
+井琪表示，5G SA是網路架構的升級，不必依賴4G核心網路，且5G SA可透過網路切片技術，依照服務、客群或地點提供網路資源優先配置，因此遠傳首先於特定場館推出。 
+
+井琪進一步指出，目前國內5G用戶滲透率約5成，日常生活中未必會感受到網路壅塞的問題，但在演唱會、跨年活動等人潮集中的場域較容易出現流量尖峰，因此於特定場域推出5G",鉅亨網,https://news.cnyes.com/news/id/6679335,4904,0,其他,0.2,1
+gnews:738c29266f8b23ab,2026-12-03T16:49+08:00,仁寶 PolyMedX 於醫療展展示智慧醫療四大應用 - 聚財網,,聚財網,https://news.google.com/rss/articles/CBMiTEFVX3lxTFAzeTdTLVczb0F4X0tPTmpITlZJZE1ZVjNFQlhNdmQ3bFNZdmR1bUdCTlBhVHhNbXoxTTFNdl92NU9EZzV1VUpZSVlLUHk?oc=5,2324,0,其他,0.2,1
+gnews:7e27208ea030dd38,2026-12-03T16:53+08:00,4923 力士 - 分析師：AI記憶體荒將持續至2030年輝達與Google合占七成以上需求- 股市爆料同學會 - CMoney,,CMoney,https://news.google.com/rss/articles/CBMiWEFVX3lxTE83WkxicWRxSmJTSjJFaXpEYUw2d2dXZ09HLUUxeGRrUzhxWG1uRHA2NXVQZnF1YkhLS0h2eDlxbHdwdFduaXJhVVpsdW5zQnRCaTJkaDFIaHY?oc=5,4923,0,產業趨勢,0.15,1
+gnews:62aa27326e195cf2,2026-12-03T16:58+08:00,【即時新聞】南亞科11月營收達473億！受惠報價上行連13個月創歷史新高 - CMoney投資網誌,,CMoney投資網誌,https://news.google.com/rss/articles/CBMikAFBVV95cUxObGZxRVltSUhxZXhJSG1Ed0hnSnlvOFNXS1NISTFpODhXZTVUREhoakhsWE5QeXRkUHp4QU55em1udE14UnF6UkNPOEhBR05LV2VnaTFsdmpkZ0pxY1pqcGVyRkxud1hLc0dfR281cmNNdmc0Q0h3X0JQTnBScXBCWW1hUVI2cEZzcUZ4T2diU1c?oc=5,2408,2,營收,0.7,1
+gnews:79e79f55c1a1927d,2026-12-03T17:23+08:00,佳世達訂醫療事業短期營收目標500億元，持續評估藥局併購標的-財經焦點情報站 - CMoney投資網誌,,CMoney投資網誌,https://news.google.com/rss/articles/CBMiggFBVV95cUxPSWFMTmtfZUx6Mng5WENnWE9aNzlBWFp4MUNTOS12SEdJVi1ib2taaGZubGJhbmxRYTk1VVpGTU5jZHFqSERDcWtKQ21OVlZibXFtemp4NW9VTXVSWVRxUENmYUJ5UVdKQTlVVEJ4dHpUSUxlV0gxQnY3eUJUZ0N2cXhB?oc=5,2352,1,法說展望,0.5,1
+gnews:6a587e372830a787,2026-12-03T17:26+08:00,00952大換血！迎台積電、奇鋐等20檔新兵 聯電、英業達遭剔 - TVBS新聞,,TVBS新聞,https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCVG5sOXlkc3dEalVCNm1wLUhIVlI3QXg1ZEk5NDQwbkhwSDFUdnhaemJvTFJVVVlJZWlBSGRGazhIaFI1cE8wWGNSQzJubGM?oc=5,2356,-1,籌碼股權,0.35,1
+cnyes:6677495,2026-12-03T17:27+08:00,〈金寶法說〉多項新品明年陸續放量 明年下半年貢獻度高於上半年,"金寶法說指出，明年POS機、智慧項圈、電源產品及直流快充樁將陸續放量，下半年貢獻高於上半年。
+第三季營收517.1億元，季增31.15%、年增25.34%，稅後純益4.53億元、EPS 0.3元，優於原先預期。
+公司推進高毛利業務，聚焦電源、量子電腦與多軌衛星，擺脫純代工模式。",鉅亨網,https://news.cnyes.com/news/id/6677495,2312,2,法說展望,0.75,1
+cnyes:6677495,2026-12-03T17:27+08:00,〈金寶法說〉多項新品明年陸續放量 明年下半年貢獻度高於上半年,"金寶法說指出，明年POS機、智慧項圈、電源產品及直流快充樁將陸續放量，下半年貢獻高於上半年。
+第三季營收517.1億元，季增31.15%、年增25.34%，稅後純益4.53億元、EPS 0.3元，優於原先預期。
+公司推進高毛利業務，聚焦電源、量子電腦與多軌衛星，擺脫純代工模式。",鉅亨網,https://news.cnyes.com/news/id/6677495,6282,0,其他,0.1,1
