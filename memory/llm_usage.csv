@@ -77,3 +77,5 @@ date,purpose,calls,prompt_tokens,completion_tokens,cost_usd,ok
 2026-12-11,analyst,11,25252,18173,0.0147032,10
 2026-12-11,attribution,20,28216,17232,0.0151379,20
 2026-12-11,news_label,6,19129,17729,0.0128023,5
+2026-12-12,rule_proposal,1,7700,3339,0.00355838,1
+2026-12-12,theme_tagging,6,5874,50723,0.0229484,1
