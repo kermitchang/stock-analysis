@@ -107,3 +107,4 @@ date,purpose,calls,prompt_tokens,completion_tokens,cost_usd,ok
 2026-12-24,analyst,10,21718,14252,0.0120669,10
 2026-12-24,attribution,20,28212,15135,0.0142561,20
 2026-12-24,news_label,8,27061,20837,0.0163286,8
+2026-12-26,rule_proposal,1,8919,4004,0.004179,1
